@@ -26,7 +26,7 @@ jobs:
           if [ ! -f vercel.json ] && [ -f /tmp/vercel.json.bak ]; then cp -a /tmp/vercel.json.bak vercel.json; fi
           if [ ! -f README.md ] && [ -f /tmp/README.md.bak ]; then cp -a /tmp/README.md.bak README.md; fi
           rm -rf steven-portfolio steven-portfolio.zip __MACOSX .github/workflows/unpack-portfolio.yml
-          find . -path ./.git -prune -o -name .DS_Store -type f -delete
+          rm -f .DS_Store assets/.DS_Store
           ls -la
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
