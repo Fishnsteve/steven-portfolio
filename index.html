@@ -390,6 +390,18 @@ footer p{color:var(--muted)}
   .ripple{display:none}
   .occ-grid,.works,#credentials .panel .chips{scroll-snap-type:x proximity}
 }
+/* desktop/big version: same spotlight glow + pond ripple as mobile */
+@media (min-width:861px){
+  .chapter,.occ,.work,.soc,.stat{position:relative;overflow:hidden}
+  .chapter::after,.occ::after,.work::after,.soc::after,.panel::after,.stat::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s ease;background:radial-gradient(230px circle at var(--mx,50%) var(--my,50%),rgba(45,212,191,.17),rgba(245,184,76,.07) 42%,transparent 68%)}
+  .spot-on::after{opacity:1}
+  .ripple{display:block;position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border:2px solid rgba(45,212,191,.75);border-radius:50%;pointer-events:none;animation:pondRipple .75s cubic-bezier(.22,1,.36,1) forwards;z-index:3}
+  @keyframes pondRipple{0%{transform:scale(.4);opacity:.9}70%{opacity:.45}100%{transform:scale(9);opacity:0}}
+}
+@media (min-width:861px) and (prefers-reduced-motion:reduce){
+  .chapter::after,.occ::after,.work::after,.soc::after,.panel::after,.stat::after{transition:none}
+  .ripple{display:none}
+}
 
 /* real-photo splurt gallery + game tiles + section jumper */
 .splurt-btn{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 18px;border-radius:99px;border:1px solid var(--amber);background:rgba(245,184,76,.14);color:var(--amber2);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;min-height:44px}
@@ -1564,10 +1576,9 @@ var spy = new IntersectionObserver(function(entries){
       return r;
     }
     card.addEventListener('pointermove', function(e){
-      if (isPhone()){ place(e); card.classList.add('spot-on'); }
+      place(e); card.classList.add('spot-on');
     }, { passive: true });
     card.addEventListener('pointerdown', function(e){
-      if (!isPhone()) return;
       var r = place(e);
       card.classList.add('spot-on');
       if (reduced) return;
