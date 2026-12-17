@@ -1,0 +1,41 @@
+name: Unpack portfolio
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/unpack.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Unpack steven-portfolio.zip to root
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/unpack
+          mkdir -p /tmp/unpack
+          unzip -q steven-portfolio.zip -d /tmp/unpack
+          echo "Zip top level:"
+          ls -la /tmp/unpack
+          if [ -d /tmp/unpack/steven-portfolio ]; then SRC=/tmp/unpack/steven-portfolio; else SRC=/tmp/unpack; fi
+          echo "Source: $SRC"
+          ls -la "$SRC"
+          rsync -a --exclude '.git/' "$SRC"/ ./
+          rm -f steven-portfolio.zip
+          rm -f .github/workflows/unpack.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          echo "Favicon-related files:"
+          find . -path ./.git -prune -o -type f \( -iname '*favicon*' -o -iname '*.ico' -o -iname '*apple-touch*' -o -iname 'site.webmanifest' \) -print
+          echo "Favicon links in index.html:"
+          grep -i -n 'favicon\|apple-touch\|manifest\|\.ico' index.html || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Publish steven-portfolio (unpack zip, remove zip and workflow)"
+          git push
