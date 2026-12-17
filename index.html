@@ -1,1 +1,1766 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Steven Ultimate Portfolio</title><meta http-equiv="refresh" content="0; url=https://muse.ai/s/ultimate-steven-website-exj71xxob9xp1xk/4TlnpRzElw0RoTVycSKw8tBYrMIOq557duatveYAZ60"></head><body><a href="https://muse.ai/s/ultimate-steven-website-exj71xxob9xp1xk/4TlnpRzElw0RoTVycSKw8tBYrMIOq557duatveYAZ60">Steven Ultimate Portfolio</a></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Fish N Steve — philosophy and comedy, with a fish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+TC:wght@500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#070d1f; --deep:#0b1530; --pond:#0e2a3a; --teal:#2dd4bf; --teal2:#38bdf8;
+  --amber:#f5b84c; --amber2:#ffdf9e; --paper:#f3ead8; --muted:#a8b4cf; --line:rgba(245,184,76,.22);
+  --card:rgba(16,28,58,.72); --serif:"Cormorant Garamond","Noto Serif TC",Georgia,serif;
+  --sans:"Outfit",system-ui,sans-serif;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.65;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+::selection{background:var(--amber);color:#1a1206}
+a{color:var(--amber2)} img{max-width:100%;display:block}
+button,a.btn{min-height:44px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);line-height:1.05;margin:0}
+h2{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:600}
+h2 em{color:var(--amber);font-style:italic}
+.kicker{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:var(--teal);font-weight:600;margin:0 0 14px}
+.lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:#dbe3f5;max-width:46rem}
+section{padding:clamp(64px,10vw,120px) 0;position:relative}
+.credit{font-size:.78rem;color:var(--muted);font-style:italic;margin-top:10px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:58px}
+.brand{font-family:var(--serif);font-size:1.35rem;font-weight:700;color:var(--paper);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--amber)}
+.doors{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;margin-left:auto}
+.doors a{color:var(--muted);text-decoration:none;font-size:.92rem;padding:10px 12px;border-radius:99px;white-space:nowrap}
+.doors a:hover,.doors a.on{color:#1a1206;background:var(--amber)}
+@media (max-width:860px){
+  nav{transition:transform .28s ease}
+  nav.nav-hidden{transform:translateY(-101%)}
+  nav:focus-within{transform:none}
+  nav .wrap{padding:0 8px;min-height:0;gap:0}
+  .doors{flex-wrap:nowrap;justify-content:flex-start;margin-left:0;width:100%;
+    overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    padding:7px 2px;gap:2px;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6px,#000 calc(100% - 24px),transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 6px,#000 calc(100% - 24px),transparent)}
+  .doors::-webkit-scrollbar{display:none}
+  .doors a{font-size:.83rem;padding:5px 10px;line-height:1.35}
+  section,header{scroll-margin-top:44px}
+}
+@media (max-width:860px) and (prefers-reduced-motion:reduce){nav{transition:none}}
+
+/* hero */
+.hero{min-height:94svh;display:flex;align-items:flex-end;padding:0;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
+@media (max-width:700px){.hero .bg img{object-position:70% 26%}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,13,31,.28),rgba(7,13,31,.05) 40%,rgba(7,13,31,.88) 88%,var(--ink))}
+.hero .inner{position:relative;z-index:2;width:100%;padding:120px 0 124px}
+.hero .fish{font-size:.8rem;letter-spacing:.5em;text-transform:uppercase;color:var(--amber2)}
+.hero h1{font-size:clamp(3.6rem,13vw,10.5rem);font-weight:700;letter-spacing:.01em;text-shadow:0 6px 40px rgba(0,0,0,.6)}
+.hero h1 .n{color:var(--amber);font-style:italic}
+.hero .tag{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,4vw,2.3rem);color:#fff;margin:6px 0 8px}
+.hero .sub{color:#dbe3f5;max-width:38rem;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.98rem;border:1px solid var(--line);color:var(--paper);background:rgba(11,21,48,.6)}
+.btn.solid{background:var(--amber);color:#1a1206;border-color:var(--amber)}
+.btn:hover{transform:translateY(-2px)}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:44px}
+.proof div{background:rgba(9,17,40,.86);padding:18px 14px;text-align:center}
+.proof b{font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.5rem);color:var(--amber);display:block;line-height:1}
+.proof span{font-size:.78rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+/* chapters */
+.river{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.chapter{background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:20px;padding:28px;position:relative;overflow:hidden}
+.chapter::before{content:attr(data-n);position:absolute;right:14px;top:2px;font-family:var(--serif);font-size:5.2rem;font-weight:700;color:rgba(45,212,191,.13);line-height:1}
+.chapter h3{font-size:1.9rem;margin-bottom:8px}
+.chapter h3 em{color:var(--amber)}
+.chapter p{color:#c9d3ea;margin:0;max-width:92%}
+.chapter .zh{color:var(--teal);font-family:"Noto Serif TC",serif}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split.rev>.media{order:2}
+.media{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.media img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
+.stat{background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:16px;padding:16px 18px}
+.stat b{font-family:var(--serif);font-size:2rem;color:var(--teal);display:block;line-height:1.05}
+.stat span{font-size:.86rem;color:var(--muted)}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.3;color:#fff;border-left:3px solid var(--amber);padding-left:22px;margin:34px 0}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-size:.82rem;color:var(--muted);margin-top:10px;letter-spacing:.08em;text-transform:uppercase}
+
+/* works grid */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.work{background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:18px;padding:24px;text-decoration:none;color:var(--paper);display:block}
+a.work:hover{border-color:var(--amber);transform:translateY(-3px)}
+.work .yr{color:var(--teal);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.work h3{font-size:1.55rem;margin:8px 0 6px}
+.work p{color:#c9d3ea;margin:0;font-size:.95rem}
+.work .go{color:var(--amber);font-weight:600;font-size:.9rem;margin-top:14px;display:inline-block}
+.band{background:linear-gradient(180deg,var(--deep),var(--pond) 55%,var(--ink));border-block:1px solid var(--line)}
+
+/* table */
+table{width:100%;border-collapse:collapse;margin-top:34px;font-size:.98rem}
+th,td{text-align:left;padding:15px 14px;border-bottom:1px solid rgba(168,180,207,.16);vertical-align:top}
+th{color:var(--teal);letter-spacing:.14em;text-transform:uppercase;font-size:.74rem}
+td:first-child{font-weight:600;color:#fff}
+td .when{color:var(--amber2);white-space:nowrap}
+.note{color:var(--muted);font-size:.9rem;margin-top:16px;max-width:52rem}
+
+/* social */
+.social{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.soc{background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:20px;padding:26px 22px;text-decoration:none;color:var(--paper)}
+.soc:hover{border-color:var(--amber);transform:translateY(-3px)}
+.soc .plat{letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;color:var(--teal);font-weight:700}
+.soc b{font-family:var(--serif);font-size:2.6rem;color:var(--amber);display:block;line-height:1.1;margin:8px 0 2px}
+.soc p{color:#c9d3ea;margin:0;font-size:.92rem}
+.soc .handle{color:#fff;font-weight:600}
+
+/* timeline */
+.tl{margin-top:44px;border-left:2px solid var(--line);padding-left:0;list-style:none}
+.tl li{position:relative;padding:0 0 30px 34px}
+.tl li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 5px rgba(245,184,76,.18)}
+.tl .y{font-family:var(--serif);font-size:1.5rem;color:var(--amber);font-weight:700}
+.tl p{margin:2px 0 0;color:#c9d3ea;max-width:46rem}
+.tl p b{color:#fff}
+
+
+/* animated metrics dashboard — compact one-page landscape */
+#metrics{padding:44px 0}
+#metrics h2{font-size:clamp(2rem,4vw,3.1rem)}
+.metrics-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.metrics-head .lede{font-size:.94rem;margin:6px 0 0;max-width:52rem}
+.metrics-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:20px}
+.panel{background:linear-gradient(160deg,rgba(16,28,58,.9),rgba(14,42,58,.75));border:1px solid rgba(45,212,191,.25);border-radius:18px;padding:16px 18px;overflow:hidden;position:relative}
+.panel h3{font-size:1.35rem;margin-bottom:2px}
+.panel h3 em{color:var(--amber)}
+.panel .sub2{color:var(--muted);font-size:.78rem;margin:0 0 10px;line-height:1.45}
+.p-lang,.p-skills,.p-pers{grid-column:span 4}
+.p-count{grid-column:span 5}.p-donut{grid-column:span 3}.p-cert{grid-column:span 4}
+.mrow{margin:9px 0}
+.mrow .lab{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:.9rem}
+.mrow .lab b{color:#fff;font-weight:600}
+.mrow .lab span{color:var(--amber2);font-size:.76rem;text-align:right;white-space:nowrap}
+.mrow .ev{color:var(--muted);font-size:.76rem;margin:1px 0 0;line-height:1.45}
+.bar{height:8px;border-radius:99px;background:rgba(168,180,207,.15);overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--teal2) 55%,var(--amber));transition:width 1.4s cubic-bezier(.22,1,.36,1)}
+.bar.amber i{background:linear-gradient(90deg,#b45309,var(--amber),var(--amber2))}
+/* hand-drawn star systems */
+.langrow{display:flex;align-items:center;gap:10px;margin:7px 0 1px}
+.langrow b{color:#fff;font-size:.92rem;min-width:104px}
+.starsys{flex:1;max-width:150px}
+.starsys svg{width:100%;height:auto;display:block;overflow:visible}
+.starsys .orbit{fill:none;stroke:rgba(45,212,191,.45);stroke-width:1;stroke-dasharray:3 4;stroke-linecap:round}
+.starsys .st{stroke-linejoin:round;stroke-linecap:round;transform-box:fill-box;transform-origin:center}
+.starsys .st.on{fill:var(--amber);stroke:var(--amber2);stroke-width:1.1}
+.starsys .st.off{fill:none;stroke:rgba(168,180,207,.5);stroke-width:1}
+#dash.played .starsys .st.on{animation:starpop .55s cubic-bezier(.22,1.4,.36,1) both}
+@keyframes starpop{from{transform:scale(.2) rotate(-24deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.langev{color:var(--muted);font-size:.76rem;margin:0 0 7px;line-height:1.45}
+.langev b{color:#dbe3f5}
+/* radar + donut */
+.chartwrap{display:flex;justify-content:center}
+.radar,.donut{width:min(100%,248px);height:auto;overflow:visible}
+.radar .ring{fill:none;stroke:rgba(168,180,207,.28);stroke-dasharray:3 5}
+.radar .axis{stroke:rgba(168,180,207,.35);stroke-dasharray:2 4}
+.radar .shape{fill:rgba(45,212,191,.28);stroke:var(--teal);stroke-width:2;stroke-linejoin:round}
+.radar .pt{fill:var(--amber);stroke:#1a1206;stroke-width:1.5}
+.radar text{fill:#dbe3f5;font-family:var(--sans);font-size:10.5px;font-weight:600}
+.radar text tspan{fill:var(--amber2)}
+#dash .radar .shape,#dash .donut .segs-g{transform-box:fill-box;transform-origin:center}
+#dash.played .radar .shape{animation:chartin 1.1s cubic-bezier(.22,1,.36,1) both}
+#dash.played .donut .segs-g{animation:chartin-d 1.1s cubic-bezier(.22,1,.36,1) both}
+@keyframes chartin-d{from{opacity:0;transform:scale(.55) rotate(-104deg)}to{opacity:1;transform:scale(1) rotate(-90deg)}}
+@keyframes chartin{from{opacity:0;transform:scale(.55) rotate(-14deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+.donut .seg{fill:none;stroke-width:21}
+.donut .hole-n{fill:var(--amber);font-family:var(--serif);font-size:27px;font-weight:700}
+.donut .hole-l{fill:var(--muted);font-family:var(--sans);font-size:8px;letter-spacing:.07em}
+.legend{list-style:none;margin:8px 0 0;padding:0;font-size:.76rem;color:#c9d3ea;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px}
+.legend b{color:#fff}
+/* counters + certs */
+.bigcounters{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bigc{background:rgba(9,17,40,.75);border:1px solid rgba(168,180,207,.16);border-radius:12px;padding:9px 6px;text-align:center}
+.bigc b{font-family:var(--serif);font-size:1.45rem;color:var(--amber);display:block;line-height:1.05}
+.bigc span{font-size:.64rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;line-height:1.3;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:.74rem;color:#dbe3f5;background:rgba(11,21,48,.6);line-height:1.5}
+.chip b{color:var(--amber2)}
+.chip.warn{border-color:rgba(56,189,248,.5)}
+.chip.warn b{color:var(--teal2)}
+.chip .zh,td .zh{font-family:"Noto Serif TC",serif}
+.replay{cursor:pointer;padding:9px 18px;font-size:.88rem}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}#dash.played .starsys .st.on,#dash.played .radar .shape,#dash.played .donut .segs-g{animation:none}}
+@media (max-width:1100px){.p-lang,.p-skills{grid-column:span 6}.p-pers{grid-column:span 6}.p-count{grid-column:span 6}.p-donut,.p-cert{grid-column:span 6}}
+@media (max-width:720px){
+  #metrics{padding:40px 0}
+  .p-lang,.p-skills,.p-pers,.p-count,.p-donut,.p-cert{grid-column:span 12}
+  .bigcounters{grid-template-columns:repeat(3,1fr)}
+  .langrow b{min-width:96px}
+}
+@media (orientation:landscape) and (min-width:1024px) and (max-height:860px){
+  #metrics{padding:26px 0}
+  #metrics h2{font-size:2.2rem}
+  .metrics-head .lede{font-size:.86rem}
+  .metrics-grid{margin-top:14px;gap:10px}
+  .panel{padding:12px 15px}
+  .mrow{margin:6px 0}.langev{margin-bottom:4px}
+  .radar,.donut{width:min(100%,208px)}
+  .bigc{padding:7px 4px}.bigc b{font-size:1.3rem}
+}
+
+/* artwork gallery */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.filters+.filters{margin-top:10px}
+.fchip{border:1px solid var(--line);background:rgba(11,21,48,.6);color:#dbe3f5;border-radius:99px;padding:10px 18px;font:inherit;font-size:.92rem;cursor:pointer}
+.fchip:hover{border-color:var(--amber)}
+.fchip.on{background:var(--amber);color:#1a1206;border-color:var(--amber);font-weight:600}
+.art-count{color:var(--muted);font-size:.9rem;margin:14px 0 0}
+.masonry{columns:3;column-gap:16px;margin-top:22px}
+.artcard{break-inside:avoid;margin:0 0 16px;background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:18px;overflow:hidden}
+.artcard[hidden]{display:none}
+.art-open{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.art-open img{width:100%;height:auto}
+.art-open:hover img{opacity:.92}
+.artcard figcaption{padding:14px 16px 16px}
+.art-title{display:block;background:none;border:0;padding:0;font-family:var(--serif);font-size:1.35rem;font-weight:600;color:#fff;text-align:left;cursor:pointer;line-height:1.15;min-height:0}
+.art-title:hover{color:var(--amber2)}
+.art-meta{display:block;color:var(--teal);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+.art-cap{color:#c9d3ea;font-size:.92rem;margin:8px 0 10px}
+.art-ig{color:var(--amber);font-weight:600;font-size:.9rem;text-decoration:none}
+.art-ig:hover{text-decoration:underline}
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(4,8,20,.94);display:none;flex-direction:column;padding:14px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.lightbox.open{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lb-count{color:var(--muted);font-size:.9rem}
+.lb-btn{background:rgba(16,28,58,.9);border:1px solid var(--line);color:var(--paper);border-radius:99px;padding:10px 18px;font:inherit;cursor:pointer;min-height:44px}
+.lb-btn:hover{border-color:var(--amber)}
+.lb-stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:12px 0}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px}
+.lb-info{max-width:760px;margin:0 auto;width:100%;text-align:center}
+.lb-info h3{font-size:1.7rem}
+.lb-info .art-meta{margin-top:4px}
+.lb-info p{color:#c9d3ea;margin:8px 0}
+.lb-nav{display:flex;justify-content:space-between;gap:12px;max-width:760px;margin:10px auto 0;width:100%}
+@media (max-width:980px){.masonry{columns:2}}
+@media (max-width:560px){#art .stats{grid-template-columns:repeat(2,1fr)!important}.art-cap{display:none}.artcard figcaption{padding:10px 12px 12px}.art-title{font-size:1.1rem}}
+
+
+/* many lives occupations */
+.occ-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.occ{background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.occ[hidden]{display:none}
+.occ img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.occ .body{padding:20px 22px 22px}
+.occ .when{color:var(--teal);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.occ h3{font-size:1.65rem;margin:7px 0 7px}
+.occ h3 em{color:var(--amber)}
+.occ p{color:#c9d3ea;margin:0;font-size:.95rem}
+.occ .zh{font-family:"Noto Serif TC",serif;color:var(--amber2)}
+@media (max-width:980px){.occ-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.occ-grid{grid-template-columns:1fr}}
+
+footer{padding:80px 0 calc(60px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;border-top:1px solid var(--line)}
+footer .big{font-family:var(--serif);font-size:clamp(2.2rem,7vw,4.5rem);font-weight:700}
+footer .big em{color:var(--amber)}
+footer p{color:var(--muted)}
+.reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:860px){
+  .river,.split,.works{grid-template-columns:1fr}
+  .split.rev>.media{order:0}
+  .social{grid-template-columns:repeat(2,1fr)}
+  .proof{grid-template-columns:repeat(2,1fr)}
+  .brand{display:none}
+  th:nth-child(3),td:nth-child(3){display:none}
+}
+@media (max-width:480px){.social{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+
+/* phone: snap decks, accordions, spotlight ripple — desktop untouched */
+.phone-hint,.deck-progress,.acc-toggle,.occ-toggle,.cred-btn,.work-more,#artMore{display:none}
+.ripple{display:none}
+@media (max-width:860px){
+  section{padding:46px 0}
+  h2{font-size:2.35rem}
+  .lede{font-size:1rem}
+  .kicker{letter-spacing:.24em;margin-bottom:10px}
+  .phone-hint{display:block;color:var(--teal);font-size:.82rem;letter-spacing:.05em;margin:14px 0 0}
+  .phone-hint::before{content:"\25C9  ";color:var(--amber)}
+  .hero{min-height:92svh}
+  .hero .inner{padding:88px 0 112px}
+  .proof{margin-top:28px}.proof div{padding:13px 8px}.proof span{font-size:.66rem}
+  .btn:hover,a.work:hover,.soc:hover{transform:none}
+  /* filter rows swipe instead of stacking */
+  .filters{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin-inline:-22px;padding:2px 22px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters::-webkit-scrollbar{display:none}
+  .fchip{flex:0 0 auto;padding:8px 15px;font-size:.88rem;min-height:40px}
+  /* story accordion, one open */
+  .river{gap:10px;margin-top:26px}
+  .chapter{padding:6px 20px}
+  .chapter::before{font-size:3.4rem;right:54px;top:8px}
+  .chapter h3{display:none}
+  .acc-toggle{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:56px;padding:10px 0;background:none;border:0;color:var(--paper);font:inherit;text-align:left;cursor:pointer}
+  .acc-toggle .acc-title{font-family:var(--serif);font-size:1.6rem;font-weight:600;line-height:1.1}
+  .acc-toggle .acc-title em{color:var(--amber)}
+  .acc-chev{flex:0 0 auto;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--amber);font-size:1.05rem;transition:transform .3s ease,background .3s ease,color .3s ease}
+  .chapter.open .acc-chev{transform:rotate(180deg);background:var(--amber);color:#1a1206}
+  .chapter p{display:none;padding:0 0 18px;max-width:100%}
+  .chapter.open p{display:block;animation:chapterIn .38s cubic-bezier(.22,1,.36,1)}
+  @keyframes chapterIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  /* horizontal snap decks with peek */
+  .occ-grid,.works{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;margin-inline:-22px;padding:4px 22px 14px;scroll-snap-type:x mandatory;scroll-padding-inline:22px;scrollbar-width:none;-webkit-overflow-scrolling:touch;align-items:flex-start}
+  .occ-grid{margin-top:18px}
+  .works{margin-top:26px}
+  .occ-grid::-webkit-scrollbar,.works::-webkit-scrollbar{display:none}
+  .occ{flex:0 0 min(84vw,350px);scroll-snap-align:start}
+  .occ img{aspect-ratio:16/10}
+  .occ .body{padding:16px 18px 18px}
+  .occ h3{font-size:1.5rem}
+  .occ p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .occ.expanded p{display:block;overflow:visible}
+  .occ-toggle{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(11,21,48,.65);color:var(--amber2);font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;min-height:40px}
+  .occ.expanded .occ-toggle{background:var(--amber);color:#1a1206;border-color:var(--amber)}
+  .work{flex:0 0 min(78vw,320px);scroll-snap-align:start;padding:20px}
+  .work h3{font-size:1.4rem}
+  .work p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+  .work.expanded p{display:block;overflow:visible}
+  .work-more{display:block;color:var(--amber);font-weight:600;font-size:.86rem;margin-top:12px}
+  .deck-progress{display:flex;align-items:center;gap:12px;margin:2px 0 0;color:var(--muted);font-size:.82rem;font-variant-numeric:tabular-nums}
+  .deck-track{flex:1;height:5px;border-radius:99px;background:rgba(168,180,207,.18);overflow:hidden}
+  .deck-track i{display:block;height:100%;width:7%;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--amber));transition:width .25s ease}
+  /* metrics, more compact */
+  #metrics{padding:38px 0}
+  .panel{padding:15px 16px}
+  .bigcounters{grid-template-columns:repeat(4,1fr)}
+  .bigc b{font-size:1.12rem}.bigc span{font-size:.56rem}
+  .langrow b{min-width:88px;font-size:.86rem}
+  /* art: 2 columns, first 12 */
+  .masonry{columns:2;column-gap:10px;margin-top:16px}
+  .artcard{margin-bottom:10px;border-radius:14px}
+  .artcard figcaption{padding:9px 11px 11px}
+  .art-title{font-size:1.02rem}
+  .art-meta{font-size:.64rem}
+  .art-ig{font-size:.8rem}
+  #art .stats{gap:8px}
+  #artMore{display:flex;width:fit-content;margin:20px auto 0}
+  /* credentials: tap-expand chips */
+  #credentials table,#credentials tbody,#credentials tr,#credentials td{display:block}
+  #credentials thead{display:none}
+  #credentials table{margin-top:24px}
+  #credentials tr{position:relative;background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:16px;padding:16px 54px 14px 18px;margin-bottom:10px;cursor:pointer;overflow:hidden}
+  #credentials td{border:0;padding:0}
+  #credentials td:first-child{font-size:.98rem;line-height:1.5}
+  #credentials .cred-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  #credentials tr.open .cred-title{display:block;overflow:visible}
+  #credentials td:nth-child(2){margin-top:6px;font-size:.85rem}
+  #credentials td:nth-child(3){display:none;margin-top:10px;color:#c9d3ea;font-size:.92rem;border-top:1px dashed rgba(168,180,207,.25);padding-top:10px}
+  #credentials tr.open td:nth-child(3){display:block;animation:chapterIn .38s cubic-bezier(.22,1,.36,1)}
+  .cred-btn{display:grid;place-items:center;position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:rgba(11,21,48,.65);color:var(--amber);font-size:1.05rem;cursor:pointer;transition:transform .3s ease,background .3s ease,color .3s ease;padding:0}
+  #credentials tr.open .cred-btn{transform:rotate(180deg);background:var(--amber);color:#1a1206}
+  /* schools served: snap row */
+  #credentials .panel .chips{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin-inline:-16px;padding:4px 16px 10px;scroll-snap-type:x mandatory;scroll-padding-inline:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #credentials .panel .chips::-webkit-scrollbar{display:none}
+  #credentials .panel .chip{flex:0 0 66%;scroll-snap-align:start;border-radius:16px;padding:14px 16px;font-size:.95rem;line-height:1.55;min-height:76px}
+  /* social + timeline, compact */
+  .social{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px}
+  .soc{padding:18px 16px}.soc b{font-size:2rem}.soc p{font-size:.85rem}
+  .tl li{padding:0 0 20px 28px}
+  .stats{gap:8px}.stat{padding:13px 14px}.stat b{font-size:1.55rem}
+  .quote{margin:24px 0}
+  /* spotlight glow + pond ripple on tap */
+  .chapter,.occ,.work,.soc,.stat{position:relative;overflow:hidden}
+  .chapter::after,.occ::after,.work::after,.soc::after,.panel::after,.stat::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s ease;background:radial-gradient(230px circle at var(--mx,50%) var(--my,50%),rgba(45,212,191,.17),rgba(245,184,76,.07) 42%,transparent 68%)}
+  .spot-on::after{opacity:1}
+  .ripple{display:block;position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border:2px solid rgba(45,212,191,.75);border-radius:50%;pointer-events:none;animation:pondRipple .75s cubic-bezier(.22,1,.36,1) forwards;z-index:3}
+  @keyframes pondRipple{0%{transform:scale(.4);opacity:.9}70%{opacity:.45}100%{transform:scale(9);opacity:0}}
+}
+@media (max-width:860px) and (prefers-reduced-motion:reduce){
+  .chapter.open p,#credentials tr.open td:nth-child(3){animation:none}
+  .acc-chev,.cred-btn,.deck-track i{transition:none}
+  .chapter::after,.occ::after,.work::after,.soc::after,.panel::after,.stat::after{transition:none}
+  .ripple{display:none}
+  .occ-grid,.works,#credentials .panel .chips{scroll-snap-type:x proximity}
+}
+
+/* real-photo splurt gallery + game tiles + section jumper */
+.splurt-btn{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 18px;border-radius:99px;border:1px solid var(--amber);background:rgba(245,184,76,.14);color:var(--amber2);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;min-height:44px}
+.splurt-btn:hover{background:var(--amber);color:#1a1206}
+.splurt-btn.none{border-color:rgba(168,180,207,.4);background:rgba(11,21,48,.5);color:var(--muted)}
+.occ>img{cursor:zoom-in}
+.life-gallery{position:fixed;inset:0;z-index:110;background:rgba(4,8,20,.96);display:none;flex-direction:column;padding:16px 18px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.life-gallery.open{display:flex}
+.lg-top{display:flex;align-items:center;gap:14px;max-width:1180px;width:100%;margin:0 auto}
+.lg-top h3{font-size:clamp(1.6rem,4vw,2.4rem);flex:1}
+.lg-top h3 em{color:var(--amber)}
+.lg-count{color:var(--teal);font-size:.9rem;white-space:nowrap}
+.lg-note{max-width:1180px;width:100%;margin:6px auto 0;color:var(--muted);font-size:.9rem}
+.lg-scroll{flex:1;overflow-y:auto;min-height:0;width:100%;max-width:1180px;margin:14px auto 0;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+.splurt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.splurt-grid figure{margin:0;background:var(--card);border:1px solid rgba(168,180,207,.2);border-radius:16px;overflow:hidden;animation:splurt .65s cubic-bezier(.22,1.35,.36,1) both;animation-delay:var(--d,0ms)}
+.splurt-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.splurt-grid figcaption{padding:10px 12px 12px;color:#dbe3f5;font-size:.86rem;line-height:1.45}
+.proxy-badge{display:inline-block;background:rgba(56,189,248,.18);border:1px solid rgba(56,189,248,.55);color:var(--teal2);border-radius:99px;padding:1px 8px;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-right:6px;vertical-align:1px}
+@keyframes splurt{0%{opacity:0;transform:scale(.25) translateY(56px) rotate(var(--r,-6deg))}60%{opacity:1}100%{opacity:1;transform:scale(1) translateY(0) rotate(0)}}
+.lg-empty{max-width:560px;margin:8vh auto;text-align:center;color:#dbe3f5}
+.lg-empty .big{font-family:var(--serif);font-size:2.2rem;color:var(--amber);margin-bottom:8px}
+@media (max-width:980px){.splurt-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.splurt-grid{grid-template-columns:repeat(2,1fr);gap:10px}.splurt-grid figcaption{font-size:.8rem;padding:8px 10px 10px}.life-gallery{padding:12px 12px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
+@media (prefers-reduced-motion:reduce){.splurt-grid figure{animation:none}}
+.game-flag{display:block;margin-top:26px}
+.game-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.game-tile{background:var(--card);border:1px solid rgba(168,180,207,.16);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--paper);display:flex;flex-direction:column;gap:4px;min-height:96px}
+.game-tile:hover{border-color:var(--amber);transform:translateY(-3px)}
+.game-tile .tag{color:var(--teal);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.game-tile .tag.hot{color:var(--amber)}
+.game-tile h3{font-size:1.28rem}
+.game-tile p{color:#c9d3ea;margin:0;font-size:.88rem;line-height:1.5}
+.game-tile .play{color:var(--amber);font-weight:600;font-size:.88rem;margin-top:auto;padding-top:8px}
+@media (max-width:980px){.game-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.game-grid{grid-template-columns:repeat(2,1fr);gap:10px}.game-tile{padding:13px 14px;min-height:88px}.game-tile h3{font-size:1.08rem}.game-tile p{display:none}.game-tile:hover{transform:none}}
+/* floating section jumper: tiny centred pill — prev, dot, next; tap dot to expand */
+.sec-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:flex;align-items:center;gap:0;background:rgba(9,17,40,.66);border:1px solid rgba(245,184,76,.18);border-radius:99px;padding:2px;backdrop-filter:blur(10px);box-shadow:0 6px 18px rgba(0,0,0,.35);opacity:.85;transition:opacity .3s ease}
+.sec-nav:hover,.sec-nav:focus-within,.sec-nav.open{opacity:1}
+.sec-nav.dim{opacity:.38}
+.sec-btn{width:36px;height:32px;min-height:0;flex:0 0 auto;border-radius:99px;border:0;background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center;padding:0}
+.sec-btn:hover{color:var(--amber2);background:rgba(245,184,76,.12)}
+.sec-btn:disabled{opacity:.28;cursor:default;background:none}
+.sec-btn svg{width:15px;height:15px;display:block}
+.sec-toggle{width:30px;height:32px;min-height:0;flex:0 0 auto;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0;border-radius:99px}
+.sec-toggle i{display:block;width:7px;height:7px;border-radius:50%;background:var(--amber);transition:transform .25s ease}
+.sec-toggle:hover i{transform:scale(1.35)}
+.sec-nav.open .sec-toggle i{transform:scale(1.5);box-shadow:0 0 0 4px rgba(245,184,76,.18)}
+.sec-panel{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,5px) scale(.94);transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center;gap:5px;width:max-content;max-width:92vw;padding:9px 14px 11px;background:rgba(9,17,40,.88);border:1px solid rgba(245,184,76,.2);border-radius:18px;backdrop-filter:blur(12px);box-shadow:0 10px 28px rgba(0,0,0,.4);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,transform .22s ease,visibility .22s}
+.sec-nav.open .sec-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0) scale(1)}
+.sec-name{color:var(--paper);font-size:.8rem;font-weight:600;line-height:1;white-space:nowrap}
+.sec-name span{color:var(--muted);font-weight:400}
+.sec-dots{display:flex;gap:2px;align-items:center}
+.sec-dots button{width:20px;height:20px;min-height:0;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.sec-dots i{display:block;width:6px;height:6px;border-radius:50%;background:rgba(168,180,207,.45);transition:all .25s ease}
+.sec-dots button.on i{width:16px;border-radius:99px;background:var(--amber)}
+.sec-progress{width:100%;height:2px;border-radius:99px;background:rgba(168,180,207,.18);overflow:hidden}
+.sec-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--amber));border-radius:99px}
+@media (prefers-reduced-motion:reduce){.sec-nav,.sec-panel,.sec-toggle i{transition:none}}
+@media print{.sec-nav{display:none}}
+body:has(.life-gallery.open) .sec-nav,body:has(.lightbox.open) .sec-nav{display:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Fish <span>N</span> Steve</a>
+  <div class="doors">
+    <a href="#story">Story</a><a href="#metrics">Metrics</a><a href="#lives">Many Lives</a><a href="#art">Art</a><a href="#food">Food</a><a href="#games">Games</a>
+    <a href="#music">Music</a><a href="#writing">Writing</a><a href="#credentials">Credentials</a><a href="#social">Social</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="bg"><img loading="lazy" decoding="async" src="assets/9342c293028d1eec.webp" alt="Painterly illustration: a floating chunk of koi pond — koi, lily pads and lantern boats — hovering above a Taiwan train platform at dusk, where Steven sits with his guitar case looking up at it"></div>
+  <div class="inner"><div class="wrap">
+    <p class="fish">Indonesia · Singapore · Japan · Taiwan</p>
+    <h1>FISH <span class="n">N</span> STEVE</h1>
+    <p class="tag">philosophy and comedy, with a fish.</p>
+    <p class="sub">Artist. Sushi hand. Classical guitarist. Classroom game-maker. Field engineer. Translator of himself into Taiwan. One pond, many waters — everything Steven has made, gathered in one place.</p>
+    <div class="cta">
+      <a class="btn solid" href="#story">Enter the pond ↓</a>
+      <a class="btn" href="https://stevens.games" target="_blank" rel="noopener">Play Stevens.games ↗</a>
+      <a class="btn" href="https://www.youtube.com/@fishnsteve" target="_blank" rel="noopener">Watch the fish ↗</a>
+    </div>
+    <div class="proof">
+      <div><b data-count="29">0</b><span>classroom games built</span></div>
+      <div><b data-count="1008">0</b><span>ELTA sessions · 11 schools taught in all + Kun Shan lecturer</span></div>
+      <div><b data-count="1471">0</b><span>YouTube videos since 2012</span></div>
+      <div><b data-count="168">0</b><span>pieces in All Artwork</span></div>
+    </div>
+    <p class="credit">Hero illustration: “The Pond Above the Platform” — the floating koi-pond chunk. Steven's own paintings, starting with “Cosmic fish pond” (2024), are in the Art gallery below.</p>
+  </div></div>
+</header>
+
+<section id="story"><div class="wrap reveal">
+  <p class="kicker">The story · eight waters</p>
+  <h2>One fish, <em>many rivers.</em></h2>
+  <p class="lede">Steven is an Indonesian living in the Tainan area of Taiwan. The fish came first — in drawings, in a username, in food — and never left. What followed is not a career ladder. It is a river system.</p>
+  <p class="phone-hint">Tap a chapter to open it — one river at a time</p>
+  <div class="river">
+    <article class="chapter" data-n="1"><h3>The <em>Fish</em></h3><p>Indonesia, Singapore, Japan, Taiwan. Fish N Steve has been the name since the early YouTube and Instagram years — fish as self, as food, as art, as philosophy. <span class="zh">魚</span> (yú) is never just a fish.</p></article>
+    <article class="chapter" data-n="2"><h3>The <em>Hands</em></h3><p>Drawing, calligraphy, sushi, gelatin art, beverages, guitar strings, server cables. A life known through the hands — and knowing which cables are yours.</p></article>
+    <article class="chapter" data-n="3"><h3>The Classroom <em>Pond</em></h3><p>Teaching started as a Kun Shan freshman in 2021–22: commissioned through the university to teach at Huádé <span class="zh" lang="zh-Hant">華德工家</span> and Yùdé <span class="zh" lang="zh-Hant">育德工家</span>, and student lecturer for English Presentation at Kun Shan itself. Then 1,008 documented ELTA sessions across 8 more schools — 7 elementary and Yùjǐng Junior High <span class="zh" lang="zh-Hant">玉井國中</span> — plus Hope Cram School in Longtian (2024–25): 11 schools in all, plus the university lecturer role. Then a pond of 29 free browser games where shy students can speak at low stakes. The pond became a thesis.</p></article>
+    <article class="chapter" data-n="4"><h3>The <em>Songs</em></h3><p>Classical guitar, chord accompaniment, singing — Teresa Teng competition finalist in 2020, guitar reels that found strangers, an ensemble application in progress.</p></article>
+    <article class="chapter" data-n="5"><h3>Existential <em>Shorts</em></h3><p>“Philosophy and comedy, with a fish.” 61 Deep Shorts, a #lifeislike diary running since 2013, existential carousels that strangers stop to argue with.</p></article>
+    <article class="chapter" data-n="6"><h3>The Translation <em>Self</em></h3><p>Indonesian, English, Mandarin, Japanese. Yoga anatomy translated into Traditional Chinese with pinyin throughout. Translating himself into Taiwan, one phrase at a time.</p></article>
+    <article class="chapter" data-n="7"><h3>The Platform at <em>Dusk</em></h3><p>December 2026: field-engineering backfill in Kaohsiung, games fixed, presentation rehearsed, thesis open, train home. Written down as “The Pond Above the Platform.”</p></article>
+    <article class="chapter" data-n="8"><h3>Next <em>Water</em></h3><p>January 2027: TOCFL exam and thesis chapters 1–3. A stable income, a teacher pilot for the pond, and reciprocal adult connection. The river keeps moving.</p></article>
+  </div>
+</div></section>
+
+
+<section id="metrics"><div class="wrap reveal">
+  <div class="metrics-head">
+    <div>
+      <p class="kicker">Animated metrics · all of Steven, one page</p>
+      <h2>Steven, <em>measured playfully.</em></h2>
+      <p class="lede">Stars, bars, radar and donut are rough self-estimates / archive depth for display — the evidence beside each is the factual part. Historical scores say historical; upcoming says upcoming.</p>
+    </div>
+    <button class="btn replay" id="replay" type="button">↻ Replay</button>
+  </div>
+
+  <div class="metrics-grid" id="dash">
+    <div class="panel p-lang">
+      <h3>Five <em>languages</em></h3>
+      <p class="sub2">Hand-drawn star systems · filled stars = rough self-estimate /5</p>
+      <div class="langrow"><b>Indonesian</b><span class="starsys" data-stars="5" role="img" aria-label="Indonesian proficiency estimate 5 of 5 stars"></span></div>
+      <p class="langev">Home language — first water, the original fish.</p>
+      <div class="langrow"><b>English</b><span class="starsys" data-stars="5" role="img" aria-label="English proficiency estimate 5 of 5 stars"></span></div>
+      <p class="langev">TOEIC L&amp;R <b>990/990</b> + Writing <b>200/200</b> (2023, historical) · TOEFL ITP <b>637</b> · Linguaskill <b>C1 ×5</b></p>
+      <div class="langrow"><b>Mandarin 中文</b><span class="starsys" data-stars="3" role="img" aria-label="Mandarin proficiency estimate 3 of 5 stars"></span></div>
+      <p class="langev">Lives, works, translates yoga anatomy in 繁中 · <b>TOCFL 9 Jan 2027 — upcoming</b></p>
+      <div class="langrow"><b>Japanese 日本語</b><span class="starsys" data-stars="2" role="img" aria-label="Japanese proficiency estimate 2 of 5 stars"></span></div>
+      <p class="langev">J.TEST <b>554/700, Level D</b> (2024) — stated as J.TEST, <b>not JLPT</b></p>
+      <div class="langrow"><b>Korean 한국어</b><span class="starsys" data-stars="1" role="img" aria-label="Korean proficiency estimate 1 of 5 stars"></span></div>
+      <p class="langev">Duolingo streak <b>1,000+ days</b> · hobby, no score claimed</p>
+    </div>
+
+    <div class="panel p-skills">
+      <h3>Skills, by <em>archive depth</em></h3>
+      <p class="sub2">Bar = how much documented work exists, not a proficiency score</p>
+      <div class="mrow"><div class="lab"><b>Teaching</b><span>1,008 ELTA sessions · 11 schools + lecturer</span></div><div class="bar"><i data-w="96" style="width:96%"></i></div></div>
+      <div class="mrow"><div class="lab"><b>Art &amp; calligraphy</b><span>168 pieces · since 2011</span></div><div class="bar"><i data-w="88" style="width:88%"></i></div></div>
+      <div class="mrow"><div class="lab"><b>Game-making</b><span>29 classroom games</span></div><div class="bar"><i data-w="82" style="width:82%"></i></div></div>
+      <div class="mrow"><div class="lab"><b>Food craft</b><span>78 sushi plates</span></div><div class="bar amber"><i data-w="74" style="width:74%"></i></div></div>
+      <div class="mrow"><div class="lab"><b>Guitar &amp; singing</b><span>Teresa Teng finalist ’20</span></div><div class="bar amber"><i data-w="70" style="width:70%"></i></div></div>
+      <div class="mrow"><div class="lab"><b>Field engineering</b><span>AECOM backfill cases</span></div><div class="bar"><i data-w="58" style="width:58%"></i></div></div>
+      <div class="mrow"><div class="lab"><b>Translation</b><span>yoga anatomy · 30-hr handout</span></div><div class="bar"><i data-w="52" style="width:52%"></i></div></div>
+      <p class="langev" style="margin-top:8px">No invented certificates — field work is case experience, stated as such.</p>
+    </div>
+
+    <div class="panel p-pers">
+      <h3>Personality, <em>honestly</em></h3>
+      <p class="sub2">Radar = playful self-placement /100 toward each pole — not a psychometric test</p>
+      <div class="chartwrap">
+      <svg class="radar" viewBox="0 0 220 205" role="img" aria-label="Personality radar, self-estimated: goofy 68, curious 72, solitude 74, high standards 60, comedy 46, each out of 100 toward that pole">
+        <circle class="ring" cx="110" cy="105" r="26"/><circle class="ring" cx="110" cy="105" r="52"/><circle class="ring" cx="110" cy="105" r="78"/>
+        <path class="axis" d="M110 105 L110 27 M110 105 L184 81 M110 105 L156 168 M110 105 L64 168 M110 105 L36 81"/>
+        <polygon class="shape" points="110,52 163,88 144,152 83,143 76,94"/>
+        <circle class="pt" cx="110" cy="52" r="3.5"/><circle class="pt" cx="163" cy="88" r="3.5"/><circle class="pt" cx="144" cy="152" r="3.5"/><circle class="pt" cx="83" cy="143" r="3.5"/><circle class="pt" cx="76" cy="94" r="3.5"/>
+        <text x="110" y="18" text-anchor="middle">Goofy <tspan>68</tspan></text>
+        <text x="216" y="78" text-anchor="end">Curious <tspan>72</tspan></text>
+        <text x="158" y="190" text-anchor="middle">Solitude <tspan>74</tspan></text>
+        <text x="62" y="190" text-anchor="middle">High standards <tspan>60</tspan></text>
+        <text x="10" y="78">Comedy <tspan>46</tspan></text>
+      </svg>
+      </div>
+      <p class="langev">Formal↔goofy, careful↔curious, people↔solitude, low stakes↔high standards, philosophy↔comedy. “Philosophy and comedy, with a fish” — near centre, on purpose.</p>
+    </div>
+
+    <div class="panel p-count">
+      <h3>Life in <em>counters</em></h3>
+      <p class="sub2">Dated snapshots, mostly mid-December 2026</p>
+      <div class="bigcounters">
+        <div class="bigc"><b data-mcount="1471">1,471</b><span>YouTube videos ’12–</span></div>
+        <div class="bigc"><b data-mcount="432351">432,351</b><span>YouTube views</span></div>
+        <div class="bigc"><b data-mcount="392">392</b><span>YouTube subs</span></div>
+        <div class="bigc"><b data-mcount="432">432</b><span>Instagram followers</span></div>
+        <div class="bigc"><b data-mcount="1008">1,008</b><span>ELTA sessions</span></div>
+        <div class="bigc"><b data-mcount="168">168</b><span>artworks archived</span></div>
+        <div class="bigc"><b data-mcount="78">78</b><span>sushi plates</span></div>
+        <div class="bigc"><b data-mcount="29">29</b><span>games in pond</span></div>
+        <div class="bigc"><b data-mcount="61">61</b><span>Deep Shorts</span></div>
+        <div class="bigc"><b data-mcount="42">42</b><span>identity marks</span></div>
+        <div class="bigc"><b data-mcount="14">14</b><span>years of archive</span></div>
+        <div class="bigc"><b data-mcount="5">5</b><span>languages</span></div>
+      </div>
+    </div>
+
+    <div class="panel p-donut">
+      <h3>Where the <em>archive lives</em></h3>
+      <p class="sub2">Donut = real item counts, to scale</p>
+      <div class="chartwrap">
+      <svg class="donut" viewBox="0 0 160 160" role="img" aria-label="Donut chart of archived items: 1,471 YouTube videos, 168 artworks, 78 sushi plates, 61 Deep Shorts, 42 identity marks, 29 games; 1,849 items total">
+        <g class="segs-g" transform="rotate(-90 80 80)">
+          <circle class="seg" cx="80" cy="80" r="54" stroke="#2dd4bf" stroke-dasharray="268 72"/>
+          <circle class="seg" cx="80" cy="80" r="54" stroke="#f5b84c" stroke-dasharray="29 311" stroke-dashoffset="-270"/>
+          <circle class="seg" cx="80" cy="80" r="54" stroke="#38bdf8" stroke-dasharray="12.5 327.5" stroke-dashoffset="-301"/>
+          <circle class="seg" cx="80" cy="80" r="54" stroke="#fb7185" stroke-dasharray="9.5 330.5" stroke-dashoffset="-315.5"/>
+          <circle class="seg" cx="80" cy="80" r="54" stroke="#a78bfa" stroke-dasharray="6 334" stroke-dashoffset="-327"/>
+          <circle class="seg" cx="80" cy="80" r="54" stroke="#ffdf9e" stroke-dasharray="4 336" stroke-dashoffset="-334.5"/>
+        </g>
+        <text class="hole-n" x="80" y="82" text-anchor="middle">1,849</text>
+        <text class="hole-l" x="80" y="97" text-anchor="middle">ITEMS COUNTED</text>
+      </svg>
+      </div>
+      <ul class="legend">
+        <li><i style="background:#2dd4bf"></i>Videos <b>1,471</b></li>
+        <li><i style="background:#f5b84c"></i>Artworks <b>168</b></li>
+        <li><i style="background:#38bdf8"></i>Sushi <b>78</b></li>
+        <li><i style="background:#fb7185"></i>Shorts <b>61</b></li>
+        <li><i style="background:#a78bfa"></i>Marks <b>42</b></li>
+        <li><i style="background:#ffdf9e"></i>Games <b>29</b></li>
+      </ul>
+    </div>
+
+    <div class="panel p-cert">
+      <h3>Credentials, <em>exactly as they stand</em></h3>
+      <p class="sub2">Full dated table in Credentials below</p>
+      <div class="chips">
+        <span class="chip"><b>TOEIC L&amp;R 990</b> perfect · ’23 · historical</span>
+        <span class="chip"><b>TOEIC Writing 200</b> perfect · ’23 · historical</span>
+        <span class="chip"><b>Linguaskill 180+ C1 ×5</b> · historical</span>
+        <span class="chip"><b>TOEFL ITP 637</b> · ’23 · historical</span>
+        <span class="chip"><b>TESOL 120 hr</b> · ’23</span>
+        <span class="chip"><b>Teaching 11 schools</b> · 1,008 ELTA sessions + Kun Shan lecturer ’21–22</span>
+        <span class="chip"><b>J.TEST D 554/700</b> · ’24 · not JLPT</span>
+        <span class="chip warn"><b>TOCFL Jan 2027</b> upcoming, not passed yet</span>
+        <span class="chip"><b>Teresa Teng finalist</b> OCAC ’20</span>
+        <span class="chip"><b>Chef/hospitality</b> diploma ’21 · beverage licence ’20</span>
+        <span class="chip"><b>Field engineering</b> AECOM backfill</span>
+        <span class="chip warn"><b>No bachelor degree</b> · year-one MBA courses, Kun Shan weekends</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+
+<section id="lives"><div class="wrap reveal">
+  <p class="kicker">Many lives · illustrated, with real photos inside</p>
+  <h2>Fifteen lives, <em>one fish.</em></h2>
+  <p class="lede">Every occupation Steven has actually held, found across his full resume, certificates and archives — teaching in 11 schools plus a university lecturer role, a hotel buffet's Japanese section, server rooms, yoga studios, stages and studios. Each life is illustrated from his records and likeness, Steven alone in the scene — tap <b>Burst open</b> on any life and its real photos splurt out: Steven, his work, his food and places, no student faces.</p>
+  <p class="phone-hint">Swipe through the lives · Burst open for real photos · tap a card to read its story</p>
+  <div class="filters" role="group" aria-label="Filter occupations">
+    <button type="button" class="fchip on" data-occ="all">All 15 lives</button>
+    <button type="button" class="fchip" data-occ="teach">Teaching &amp; guidance · 5</button>
+    <button type="button" class="fchip" data-occ="hands">Hands &amp; field · 6</button>
+    <button type="button" class="fchip" data-occ="creator">Creator &amp; research · 4</button>
+  </div>
+  <p class="art-count" id="occCount" aria-live="polite">Showing all 15 occupations</p>
+  <div class="occ-grid" id="occGrid">
+<article class="occ" data-life="elta" data-cat="teach"><img src="assets/8d02da43bce58f52.webp" alt="Illustration of Steven alone in a dusk classroom, a glowing koi-pond game on the smartboard behind him" loading="lazy"><div class="body"><span class="when">2023 – present · ELTA South</span><h3>ELTA <em>teacher</em></h3><p>1,008 documented sessions (Aug 2024 – Jun 2026) across 8 schools: Jiǔfènzǐ <span class="zh" lang="zh-Hant">九份子國中小</span>, Gōngchéng <span class="zh" lang="zh-Hant">公誠國小</span>, Xǐshù (Sishu) <span class="zh" lang="zh-Hant">喜樹國小</span>, Shěnggōng <span class="zh" lang="zh-Hant">省躬國小</span>, Àimén <span class="zh" lang="zh-Hant">隘門國小</span> and Nèi'ǎn <span class="zh" lang="zh-Hant">內垵國小</span> in Penghu, Běiliáo <span class="zh" lang="zh-Hant">北寮國小</span>, and Yùjǐng Junior High <span class="zh" lang="zh-Hant">玉井國中</span>. Winter and spring camps in 2023, Penghu camps in 2025; Sishu 11 periods a week to mid-January 2027, Beiliao 7 a week now.</p></div></article>
+<article class="occ" data-life="highschool" data-cat="teach"><img src="assets/cd483710e2937e24.webp" alt="Illustration of Steven alone at a teacher's desk in an empty vocational high-school classroom at dusk, guitar case beside him" loading="lazy"><div class="body"><span class="when">Oct 2021 – May 2022 · freshman year</span><h3>High-school English <em>instructor</em></h3><p>Before ELTA, as a Kun Shan freshman commissioned through the university: Huádé Gōngjiā <span class="zh" lang="zh-Hant">華德工家</span>, Kaohsiung (Oct–Nov 2021), then Yùdé Gōngjiā <span class="zh" lang="zh-Hant">育德工家</span>, Xinying (Feb – 27 May 2022). A first-year teaching high-schoolers.</p></div></article>
+<article class="occ" data-life="lecturer" data-cat="teach"><img src="assets/e53f5633e6575605.webp" alt="Illustration of Steven lecturing alone from a podium in an empty university lecture hall, koi painting on the screen" loading="lazy"><div class="body"><span class="when">Dec 2021 – Jan 2022 · freshman year</span><h3>Kun Shan student <em>lecturer</em></h3><p>Student lecturer for the English Presentation Workshop at his own university, 崑山科技大學 Kun Shan University of Technology — lecturing while still a first-year student.</p></div></article>
+<article class="occ" data-life="hope" data-cat="teach"><img src="assets/38839b692bb2118c.webp" alt="Illustration of Steven alone writing at a desk in a quiet cram-school classroom, alphabet chart on the wall" loading="lazy"><div class="body"><span class="when">2024 – 2025 · Longtian, Tainan</span><h3>Hope Cram School <em>teacher</em></h3><p>Part-time English teaching at Hope Cram School in Longtian, alongside the ELTA years — the eleventh school on the list.</p></div></article>
+<article class="occ" data-life="engineer" data-cat="hands"><img src="assets/d5050b1db3e969b7.webp" alt="Illustration of Steven in a server aisle, switch LEDs glowing, koi reflected in the rack glass" loading="lazy"><div class="body"><span class="when">Contract cases · current 2026</span><h3>Field engineer / <em>IT smart hands</em></h3><p>On-site cases across Kaohsiung and Tainan — AECOM IT backfill in Dec 2026, Aruba switch installs and cabling, enterprise router configuration, UPS site audits, OS reimaging, industrial sensor deployment. Basic switch/console/RJ45 with instruction; no invented certificates.</p></div></article>
+<article class="occ" data-life="sushi" data-cat="hands"><img src="assets/d7bbf5fe8ba2fe3c.webp" alt="Illustration of Steven in chef whites at a hotel buffet Japanese section, arranging intricate nigiri, maki and sashimi beside an ice koi" loading="lazy"><div class="body"><span class="when">2018 – 2021 · Crowne Plaza Tainan</span><h3>Buffet chef, <em>Japanese section</em></h3><p>The sushi years: buffet chef on the Japanese section at Crowne Plaza Tainan, plus a catering internship at Element — intricate nigiri, maki and sashimi work. 78 sushi plates survive in his archive. Restaurant Management diploma, Liùxìn <span class="zh" lang="zh-Hant">六信高中</span>, 2021.</p></div></article>
+<article class="occ" data-life="beverage" data-cat="hands"><img src="assets/02cd25e95378d80b.webp" alt="Illustration of Steven in an apron crafting a gelatin flower under glass, colourful layered drinks beside him" loading="lazy"><div class="body"><span class="when">Licence 2020 · gelatin workshop 2023</span><h3>Beverage, gelatin &amp; <em>recipe craft</em></h3><p>Class C beverage-preparation technician licence (<span class="zh" lang="zh-Hant">飲料調製</span> yǐnliào tiáozhì), 7 Sep 2020. Gelatin-art workshop in 2023, and recipe books that keep growing.</p></div></article>
+<article class="occ" data-life="yoga" data-cat="hands"><img src="assets/80f8cb38ef908cbd.webp" alt="Illustration of Steven seated on a yoga mat with a headset and notebook, empty mats and anatomy charts around him" loading="lazy"><div class="body"><span class="when">2026 – 2027 · Sunday sessions</span><h3>Yoga anatomy <em>translator</em></h3><p>Live English-to-Mandarin translator for Sunday yoga anatomy and kinetics, including the translated 30-hour handout. Sessions 20 Dec 2026 and 17 Jan 2027.</p></div></article>
+<article class="occ" data-life="guitar" data-cat="hands"><img src="assets/cdd538fb3828088d.webp" alt="Illustration of Steven playing classical guitar by a lantern-lit pond at dusk, ripples spreading from the soundhole" loading="lazy"><div class="body"><span class="when">Ongoing · finalist 7 Oct 2020</span><h3>Classical guitarist &amp; <em>singer</em></h3><p>Classical guitar, chord accompaniment and self-accompanied singing. Teresa Teng Singing Competition finalist (OCAC, 2020); community and church performances, guitar reels that found strangers.</p></div></article>
+<article class="occ" data-life="ocac" data-cat="teach"><img src="assets/16c1798d0ad032d1.webp" alt="Illustration of Steven alone at a counselor's desk with notebooks, suitcase and a window over a pond at dusk" loading="lazy"><div class="body"><span class="when">Summers 2023 & 2024 · Chien Hsin University</span><h3>OCAC life-guidance <em>counselor</em></h3><p>Overseas Youth life-guidance counselor for OCAC (25 Jun – 8 Jul 2023; 24 Jun – 19 Jul 2024), guiding the Indonesia class in 2024 — with an excellent-performance record.</p></div></article>
+<article class="occ" data-life="secretary" data-cat="hands"><img src="assets/7c956385c1be81c3.webp" alt="Illustration of Steven at a university office desk with documents, inventory ledgers and a small fish globe" loading="lazy"><div class="body"><span class="when">2022 – 2023 · Kun Shan University</span><h3>University office <em>secretary</em></h3><p>Office secretary at Kun Shan — documentation and inventory, the quiet administrative life between teaching lives.</p></div></article>
+<article class="occ" data-life="games" data-cat="creator"><img src="assets/5080fd8736768d8d.webp" alt="Illustration of Steven at his desk, an isometric koi-pond game world glowing on the monitor" loading="lazy"><div class="body"><span class="when">Current · stevens.games</span><h3>Stevens.games <em>creator</em></h3><p>Designer and builder of 29 free, no-login classroom browser games — 8 featured around the isometric pond — so shy students can speak English at low stakes.</p></div></article>
+<article class="occ" data-life="artist" data-cat="creator"><img src="assets/ee84ec7f41889e3d.webp" alt="Illustration of Steven painting a cosmic koi pond on a tall canvas, portraits and calligraphy pinned around the studio" loading="lazy"><div class="body"><span class="when">Archive since 2011 · 168 pieces</span><h3>Artist &amp; <em>calligrapher</em></h3><p>Fish, portraits, calligraphy, architecture studies, logo and recipe design. 168 items in the All Artwork album; 48 actual works are in the Art gallery below.</p></div></article>
+<article class="occ" data-life="youtuber" data-cat="creator"><img src="assets/b671163fe16b09dd.webp" alt="Illustration of Steven before a camera and ring light, a lantern-lit pond through the window behind him" loading="lazy"><div class="body"><span class="when">Since 2012 · 1,471 videos</span><h3>YouTuber &amp; <em>blogger</em></h3><p>Fish N Steve on YouTube since 28 Sep 2012 — 1,471 videos, 392 subscribers (Dec 2026 snapshot) — plus the Fish N Steve Random Journal blog and 61 Deep Shorts. Philosophy and comedy, with a fish.</p></div></article>
+<article class="occ" data-life="thesis" data-cat="creator"><img src="assets/0596eb38c8bfc45e.webp" alt="Illustration of Steven at a library desk with laptop and papers, a thought-bubble koi pond above him" loading="lazy"><div class="body"><span class="when">Chapters 1–3 due 9 Jan 2027</span><h3>Thesis <em>researcher</em></h3><p>Qualitative case study of stevens.games: low-stakes gamified elementary English learning, affective anxiety and willingness to communicate. The classroom pond, examined properly.</p></div></article>
+  </div>
+  <div class="deck-progress"><span class="deck-track"><i id="occFill"></i></span><span id="occPos">1 / 15</span><span>Swipe →</span></div>
+  <p class="note">Architecture appears in the Art gallery as sketching and spatial imagination — no architect job or licence is claimed. Guitar teaching is an application in progress, not yet a job, so it is not listed as one. Dates are from Steven's resume and certificates; the Yùjǐng Junior High posting is Steven's own addition, its exact dates still to be pinned down.</p>
+</div></section>
+
+<section id="art" class="band"><div class="wrap reveal">
+  <p class="kicker">Artwork · Steven's own hand, 2014–2026</p>
+  <h2>“I don't draw for glory or money, <em>but for the people around me…”</em></h2>
+  <p class="lede">These are the actual works — 24 pulled from Steven's Instagram posts, story highlights and archived posts (@steven611com), and 24 more from his Google Photos archive. Not illustrations of them. Fish, portraits, calligraphy, architecture studies, logo and recipe design: one hand, twelve years. Tap any piece to see it large.</p>
+  <div class="stats" style="grid-template-columns:repeat(4,1fr)">
+    <div class="stat"><b>48</b><span>actual artworks shown here — 24 Instagram + 24 Google Photos</span></div>
+    <div class="stat"><b>2014–2026</b><span>span of this selection</span></div>
+    <div class="stat"><b>168</b><span>items in the All Artwork album</span></div>
+    <div class="stat"><b>846</b><span>posts, highlights &amp; archived posts checked</span></div>
+  </div>
+  <div class="filters" role="group" aria-label="Filter artworks by source">
+    <button type="button" class="fchip on" data-source-f="all">All sources · 48</button>
+    <button type="button" class="fchip" data-source-f="instagram">Instagram · 24</button>
+    <button type="button" class="fchip" data-source-f="google">Google Photos · 24</button>
+  </div>
+  <div class="filters" role="group" aria-label="Filter artworks by theme">
+    <button type="button" class="fchip on" data-theme="all">All themes</button>
+    <button type="button" class="fchip" data-theme="fish">Fish</button>
+    <button type="button" class="fchip" data-theme="portrait">Portraits &amp; figure</button>
+    <button type="button" class="fchip" data-theme="design">Design &amp; food</button>
+    <button type="button" class="fchip" data-theme="sketch">Sketch &amp; calligraphy</button>
+  </div>
+  <div class="filters" role="group" aria-label="Filter artworks by era">
+    <button type="button" class="fchip on" data-era-f="all">All years</button>
+    <button type="button" class="fchip" data-era-f="early">2014–2017 · school &amp; fish</button>
+    <button type="button" class="fchip" data-era-f="mid">2020–2021 · hotel &amp; tablet</button>
+    <button type="button" class="fchip" data-era-f="recent">2022–2026 · recent</button>
+    <button type="button" class="fchip" data-era-f="unknown">Undated</button>
+  </div>
+  <p class="art-count" id="artCount" aria-live="polite">Showing all 48 artworks</p>
+  <div class="masonry" id="masonry">
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="recent" data-year="2024">
+<button type="button" class="art-open" data-i="0" aria-label="Open larger: Cosmic fish pond — Steven (b.1997)"><img src="assets/d9011d03c6a2799b.webp" alt="Steven&#x27;s digital painting of a swirling cosmic pond filled with koi and goldfish among stars" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="0">Cosmic fish pond — Steven (b.1997)</button>
+<span class="art-meta">29 Jan 2024 · 16 likes · 1 comment · Instagram post</span>
+<p class="art-cap">“Damn artwork is never done.., 2024. Pixels on 14.6″ screen, 5008×3344px².” #vangogh</p>
+<a class="art-ig" href="https://www.instagram.com/p/C2sFhNVxHQi/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait" data-era="recent" data-year="2023">
+<button type="button" class="art-open" data-i="1" aria-label="Open larger: Portrait of an elder"><img src="assets/5916ab17a51b6cf6.webp" alt="Oil pastel portrait by Steven of an elderly man with a moustache, a scooter sketched behind him" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="1">Portrait of an elder</button>
+<span class="art-meta">4 Jun 2023 · 8 likes · Instagram post (carousel)</span>
+<p class="art-cap">“Akong Doko? Steven, 2023. Oil Pastel on Paper.” Made while teaching young people to cherish memories of loved ones. #島嶼的集體記憶</p>
+<a class="art-ig" href="https://www.instagram.com/p/CtEa89dBIs3/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="2" aria-label="Open larger: Bubble fish world"><img src="assets/b8ca5bb0709e1f15.webp" alt="Steven&#x27;s painting of colourful fish swimming inside a glass bubble world" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="2">Bubble fish world</button>
+<span class="art-meta">11 Oct 2021 · 16 likes · Instagram post</span>
+<p class="art-cap">“You won&#x27;t believe why I made this art..”</p>
+<a class="art-ig" href="https://www.instagram.com/p/CU5m0pghPWW/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="3" aria-label="Open larger: Fish Misery"><img src="assets/068460efae22241a.webp" alt="Steven&#x27;s dark blue painting of a school of fish swimming through deep water" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="3">Fish Misery</button>
+<span class="art-meta">8 Oct 2021 · 25 likes · 2 comments · Instagram post</span>
+<p class="art-cap">“Misery doesn&#x27;t love just company. Misery does also love schools of Fish.”</p>
+<a class="art-ig" href="https://www.instagram.com/p/CUxi0xoB3ko/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="design" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="4" aria-label="Open larger: Taiwanese nabeyaki noodle logo"><img src="assets/6c6524942624b1de.webp" alt="Steven&#x27;s logo design: a cartoon chef portrait with chopsticks lifting noodles, Chinese calligraphy lettering" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="4">Taiwanese nabeyaki noodle logo</button>
+<span class="art-meta">18 Jul 2021 · 9 likes · Instagram post (carousel)</span>
+<p class="art-cap">“Still Draft II — Taiwanese Nabeyaki Noodle Logo Design.” 鍋燒意麵 (guōshāo yìmiàn).</p>
+<a class="art-ig" href="https://www.instagram.com/p/CReWTMMlC7l/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="5" aria-label="Open larger: Fish Composition IV"><img src="assets/dc08b32c65b9d20e.webp" alt="Steven&#x27;s luminous digital painting of gold and white koi gliding through green water" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="5">Fish Composition IV</button>
+<span class="art-meta">27 May 2021 · 16 likes · 3 comments · Instagram post</span>
+<p class="art-cap">“Fish Composition IV.” Drawn on tablet.</p>
+<a class="art-ig" href="https://www.instagram.com/p/CPZ2TXMFVUj/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="sketch" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="6" aria-label="Open larger: London Bridge study"><img src="assets/eeea70147e679209.webp" alt="Steven&#x27;s pencil sketch of London&#x27;s Tower Bridge" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="6">London Bridge study</button>
+<span class="art-meta">15 Apr 2021 · 25 likes · 2 comments · Instagram post (carousel)</span>
+<p class="art-cap">From a carousel of independent studies: “1. London Bridge, 2. Some Germany parliament building…, 6. Notre-Dame three-point perspective…”</p>
+<a class="art-ig" href="https://www.instagram.com/p/CNtNal6lSWR/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="design" data-era="recent" data-year="2026">
+<button type="button" class="art-open" data-i="7" aria-label="Open larger: Google Doodle shirt design"><img src="assets/0327d5842382a1e9.webp" alt="Steven&#x27;s colourful Google Doodle lettering design printed on a shirt" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="7">Google Doodle shirt design</button>
+<span class="art-meta">10 Jun 2026 · 8 likes · 2 comments · Instagram post (carousel)</span>
+<p class="art-cap">“Visually preserving my Google doodle shirt before it disappears (my doodle4google design).” #sg50</p>
+<a class="art-ig" href="https://www.instagram.com/p/DZZntfHEZ2s/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="8" aria-label="Open larger: Manager #1 — Swag Boss"><img src="assets/bddb1ef1f7249a81.webp" alt="Steven&#x27;s digital portrait of a man in a green shirt holding a book, lettered Swag Boss" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="8">Manager #1 — Swag Boss</button>
+<span class="art-meta">14 Feb 2020 · 27 likes · Instagram post (carousel)</span>
+<p class="art-cap">“Manager #1. Happy Retirement, Dad!” Digital painting on tablet.</p>
+<a class="art-ig" href="https://www.instagram.com/p/B8jRTB3A0S4/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="early" data-year="2017">
+<button type="button" class="art-open" data-i="9" aria-label="Open larger: Never age, never grow old"><img src="assets/9d5e0560853b11a9.webp" alt="Steven&#x27;s large colourful fish painting leaning in his studio among art supplies" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="9">Never age, never grow old</button>
+<span class="art-meta">9 Oct 2017 · 20 likes · 2 comments · Instagram post</span>
+<p class="art-cap">“never age. never grow old.” #fishnsteve — the large fish painting in the studio.</p>
+<a class="art-ig" href="https://www.instagram.com/p/BaCNCzTg7JD/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait" data-era="early" data-year="2017">
+<button type="button" class="art-open" data-i="10" aria-label="Open larger: Portrait — Eloise Webb series"><img src="assets/5782265fa4829b8f.webp" alt="Steven&#x27;s coloured-pencil portrait of a young woman in a sketchbook" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="10">Portrait — Eloise Webb series</button>
+<span class="art-meta">8 Jun 2017 · 22 likes · 7 comments · Instagram post</span>
+<p class="art-cap">“In this world of lemons, when a stranger gives you apples, make an applenade.” #eloisewebbseries</p>
+<a class="art-ig" href="https://www.instagram.com/p/BVFNCHfgMei/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="early" data-year="2017">
+<button type="button" class="art-open" data-i="11" aria-label="Open larger: The I / tiniest fish painting"><img src="assets/ad9850796677c68f.webp" alt="Steven&#x27;s textured green and gold abstract painting with a tiny fish" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="11">The I / tiniest fish painting</button>
+<span class="art-meta">2 Mar 2017 · 22 likes · Instagram post</span>
+<p class="art-cap">“The &#x27;I&#x27;s that we proudly broadcast to the world are anything but a mere single dot… in a scale of a tiniest little fish.” #fishnsteve</p>
+<a class="art-ig" href="https://www.instagram.com/p/BRKfrqHg_jf/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish sketch" data-era="early" data-year="2017">
+<button type="button" class="art-open" data-i="12" aria-label="Open larger: Koi colour-pencil study"><img src="assets/1f0f48044143fb77.webp" alt="Steven&#x27;s colour-pencil drawing of orange and white koi carp" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="12">Koi colour-pencil study</button>
+<span class="art-meta">4 Feb 2017 · 23 likes · 1 comment · Instagram post</span>
+<p class="art-cap">“I did not remember when I did this, but now after I&#x27;ve done it, I do remember.” Colour pencil.</p>
+<a class="art-ig" href="https://www.instagram.com/p/BQFiyzZluAj/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait" data-era="early" data-year="2015">
+<button type="button" class="art-open" data-i="13" aria-label="Open larger: Grandparents painting"><img src="assets/1d115c0d11ed2a39.webp" alt="Steven&#x27;s tall painting of his smiling grandparents against a green background" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="13">Grandparents painting</button>
+<span class="art-meta">27 Nov 2015 · 17 likes · 1 comment · Instagram post</span>
+<p class="art-cap">“A painting a day keeps the boredom away.”</p>
+<a class="art-ig" href="https://www.instagram.com/p/-nmMonIJND/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait" data-era="early" data-year="2015">
+<button type="button" class="art-open" data-i="14" aria-label="Open larger: Boredom I — dancer"><img src="assets/57c7b17e06a3314c.webp" alt="Steven&#x27;s watercolour of a dancer in a red dress stretching by tall windows" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="14">Boredom I — dancer</button>
+<span class="art-meta">22 Nov 2015 · 19 likes · Instagram post</span>
+<p class="art-cap">“Boredom I.”</p>
+<a class="art-ig" href="https://www.instagram.com/p/-ZAu5ZIJFW/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait sketch" data-era="early" data-year="2015">
+<button type="button" class="art-open" data-i="15" aria-label="Open larger: Gandhi portrait"><img src="assets/9784058e04cb9705.webp" alt="Steven&#x27;s pencil and colour portrait study of Gandhi" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="15">Gandhi portrait</button>
+<span class="art-meta">3 Apr 2015 · 21 likes · 9 comments · Instagram post</span>
+<p class="art-cap">Posted with his poem: “I imagine a place / it mesmerizes my mind / where on earth am I / Am I on the earth?…”</p>
+<a class="art-ig" href="https://www.instagram.com/p/1AY8W3oJPp/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish sketch" data-era="early" data-year="2014">
+<button type="button" class="art-open" data-i="16" aria-label="Open larger: Fish banknotes sketch"><img src="assets/995ff171523818d5.webp" alt="Steven&#x27;s sketchbook page of fish drawn as banknotes" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="16">Fish banknotes sketch</button>
+<span class="art-meta">4 Jan 2014 · 13 likes · 5 comments · Instagram post</span>
+<p class="art-cap">“Excuse for final year exam.” Fish drawn as banknotes.</p>
+<a class="art-ig" href="https://www.instagram.com/p/iwG-kTIJGp/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="design" data-era="recent" data-year="2023">
+<button type="button" class="art-open" data-i="17" aria-label="Open larger: Sushi self-expression drawing"><img src="assets/2ad33dc483ba5f3a.webp" alt="Steven&#x27;s story photo of his drawings and handmade sushi figures on a desk" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="17">Sushi self-expression drawing</button>
+<span class="art-meta">10 May 2023 · Instagram highlight story</span>
+<p class="art-cap">“Thanks for helping me with self expression.” From his story highlights — drawings and handmade sushi figures.</p>
+<a class="art-ig" href="https://www.instagram.com/stories/highlights/17940122572386281/?story_media_id=3099499679239636670" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="recent" data-year="2025">
+<button type="button" class="art-open" data-i="18" aria-label="Open larger: FishZen pond"><img src="assets/1ef4c58e013936aa.webp" alt="Steven&#x27;s flat illustration of a teal pond with lily pads and cartoon fish, from his story highlights" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="18">FishZen pond</button>
+<span class="art-meta">2 Aug 2025 · Instagram highlight story</span>
+<p class="art-cap">From the FishZen story highlights, captioned simply: “dinner.”</p>
+<a class="art-ig" href="https://www.instagram.com/stories/highlights/17981537864718579/?story_media_id=3690318722981743999" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="sketch" data-era="recent" data-year="2022">
+<button type="button" class="art-open" data-i="19" aria-label="Open larger: Calligraphy artwork"><img src="assets/50f297cb6d73e05f.webp" alt="Steven&#x27;s bold black Chinese calligraphy artwork on white" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="19">Calligraphy artwork</button>
+<span class="art-meta">13 Jan 2022 · Archived Instagram post</span>
+<p class="art-cap">No caption on the archived post — the brushwork speaks.</p>
+<a class="art-ig" href="https://www.instagram.com/p/CYqoSizlS1w/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="design fish" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="20" aria-label="Open larger: Fish recipe illustration"><img src="assets/67d85ea08a53dfa2.webp" alt="Steven&#x27;s illustrated fish recipe with ingredients, bowl and seasonings" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="20">Fish recipe illustration</button>
+<span class="art-meta">18 Jun 2021 · Archived Instagram post</span>
+<p class="art-cap">No caption on the archived post. A recipe drawn instead of written.</p>
+<a class="art-ig" href="https://www.instagram.com/p/CQQjIGLFQL0/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="fish" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="21" aria-label="Open larger: Golden fish"><img src="assets/a42abe38aa22f508.webp" alt="Steven&#x27;s painting of a golden fish blowing a bubble in deep blue water" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="21">Golden fish</button>
+<span class="art-meta">7 Jun 2020 · 1 like · Archived Instagram post</span>
+<p class="art-cap">Posted with a long, raw piece of self-examination — full caption on Instagram.</p>
+<a class="art-ig" href="https://www.instagram.com/p/CBIw6IjgLas/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="portrait" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="22" aria-label="Open larger: Manager #3 portrait"><img src="assets/1571e19965701255.webp" alt="Steven&#x27;s digital portrait of a smiling manager in glasses and a suit" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="22">Manager #3 portrait</button>
+<span class="art-meta">30 Mar 2020 · 15 likes · Archived Instagram post</span>
+<p class="art-cap">“Manager #3.” #crowneplazatainan — from the hotel years.</p>
+<a class="art-ig" href="https://www.instagram.com/p/B-Yzm6VDwXK/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="instagram" data-themes="sketch" data-era="early" data-year="2015">
+<button type="button" class="art-open" data-i="23" aria-label="Open larger: Cathedral architecture sketch"><img src="assets/f1ac47b2044b5b2f.webp" alt="Steven&#x27;s ink sketch of Gothic cathedral architecture" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="23">Cathedral architecture sketch</button>
+<span class="art-meta">20 Jun 2015 · 11 likes · Archived Instagram post</span>
+<p class="art-cap">Captioned, in full: “sing.”</p>
+<a class="art-ig" href="https://www.instagram.com/p/4KEm0KIJHM/" target="_blank" rel="noopener">View on Instagram ↗</a></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="portrait" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="24" aria-label="Open larger: Eye and Smile Study"><img src="assets/74f85cf7150ed369.webp" alt="Steven&#x27;s digital painting studying a surreal eye and smiling mouth" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="24">Eye and Smile Study</button>
+<span class="art-meta">Date unknown · Digital painting · Google Photos</span>
+<p class="art-cap">Surreal facial-feature study.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="sketch" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="25" aria-label="Open larger: Chromatic Abstraction"><img src="assets/419d6c1de2b4f719.webp" alt="Steven&#x27;s dense multicolour abstract digital painting" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="25">Chromatic Abstraction</button>
+<span class="art-meta">Date unknown · Digital painting · Google Photos</span>
+<p class="art-cap">Dense multicolour abstract field.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish" data-era="early" data-year="2016">
+<button type="button" class="art-open" data-i="26" aria-label="Open larger: Seabed Fish Painting"><img src="assets/29976f7aa676c21b.webp" alt="Steven&#x27;s painting of fish and shells over a rocky seabed" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="26">Seabed Fish Painting</button>
+<span class="art-meta">25 Jun 2016 · Painting, photographed · Google Photos</span>
+<p class="art-cap">Fish and shells over a rocky seabed.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish sketch" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="27" aria-label="Open larger: Koi Line Study"><img src="assets/9f26b04fa013fdbc.webp" alt="Steven&#x27;s line drawing of koi, a turtle and a frog with construction lines" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="27">Koi Line Study</button>
+<span class="art-meta">Date unknown · Digital line drawing · Google Photos</span>
+<p class="art-cap">Koi, turtle and frog construction lines.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design sketch" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="28" aria-label="Open larger: Project: Children Book Sketches"><img src="assets/8787a5f6ab59112f.webp" alt="Steven&#x27;s children&#x27;s book character and animal concept sketch sheet" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="28">Project: Children Book Sketches</button>
+<span class="art-meta">Date unknown · Digital sketch sheet · Google Photos</span>
+<p class="art-cap">Character and animal concept sheet; title as written in the artwork.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="portrait" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="29" aria-label="Open larger: Elder Portrait, Red Cap"><img src="assets/95f0bd779d7998ad.webp" alt="Steven&#x27;s textured digital portrait of an elder wearing a red cap" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="29">Elder Portrait, Red Cap</button>
+<span class="art-meta">Date unknown · Digital painting · Google Photos</span>
+<p class="art-cap">Textured portrait of an elder in a red cap.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="portrait" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="30" aria-label="Open larger: Mermaid Figure"><img src="assets/76d267a94a7e10e9.webp" alt="Steven&#x27;s digital painting of a mermaid under a starry sky" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="30">Mermaid Figure</button>
+<span class="art-meta">Date unknown · Digital painting · Google Photos</span>
+<p class="art-cap">Mermaid under a starry sky.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish design" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="31" aria-label="Open larger: Fish N Steve Cosmic Banner"><img src="assets/229b35245ae43cb0.webp" alt="Steven&#x27;s cosmic Fish N Steve banner illustration" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="31">Fish N Steve Cosmic Banner</button>
+<span class="art-meta">23 Feb 2020 · Digital illustration · Google Photos</span>
+<p class="art-cap">Cosmic fish banner artwork.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish design" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="32" aria-label="Open larger: Fish in Taiwan"><img src="assets/3186ba11f9e6b43e.webp" alt="Steven&#x27;s illustration with the Taiwan flag, a street scene and Fish lettering" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="32">Fish in Taiwan</button>
+<span class="art-meta">7 Feb 2020 · Digital illustration · Google Photos</span>
+<p class="art-cap">Taiwan flag, street scene and Fish lettering.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="portrait design" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="33" aria-label="Open larger: Fish Drawing ART — Self-Portrait"><img src="assets/4a1a1dbe0795faea.webp" alt="Steven&#x27;s self-portrait collage with Fish Drawing ART lettering" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="33">Fish Drawing ART — Self-Portrait</button>
+<span class="art-meta">22 Apr 2020 · Digital collage / portrait · Google Photos</span>
+<p class="art-cap">Steven with Fish Drawing ART lettering.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design fish sketch" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="34" aria-label="Open larger: Fish N Steve Ink Logo"><img src="assets/63f68b9ee4c74c93.webp" alt="Steven&#x27;s fish-shaped calligraphic Fish N Steve ink logo" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="34">Fish N Steve Ink Logo</button>
+<span class="art-meta">20 Dec 2020 · Digital ink / logo · Google Photos</span>
+<p class="art-cap">Fish-shaped calligraphic logo.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish design" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="35" aria-label="Open larger: Origami Fish and Star Box"><img src="assets/4c5c025f35a13cd8.webp" alt="Steven&#x27;s white origami fish resting over multicoloured paper stars" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="35">Origami Fish and Star Box</button>
+<span class="art-meta">22 Jan 2020 · Paper craft, photographed · Google Photos</span>
+<p class="art-cap">White origami fish over multicoloured paper stars.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="sketch" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="36" aria-label="Open larger: Park Sketch in Hand"><img src="assets/32e35b914350dedc.webp" alt="Steven holding his architectural pencil sketch in a park" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="36">Park Sketch in Hand</button>
+<span class="art-meta">9 Apr 2020 · Pencil sketch, photographed outdoors · Google Photos</span>
+<p class="art-cap">Architectural sketch held in a park.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="sketch" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="37" aria-label="Open larger: Interior Perspective Sketch"><img src="assets/fa6bb1a6f6c2844c.webp" alt="Steven&#x27;s pencil perspective study of a room and staircase" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="37">Interior Perspective Sketch</button>
+<span class="art-meta">16 Apr 2021 · Pencil on paper · Google Photos</span>
+<p class="art-cap">Room and staircase perspective study.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="sketch" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="38" aria-label="Open larger: Cathedral City Sketch"><img src="assets/c7b34b2531e4cc67.webp" alt="Steven&#x27;s dense pencil study of a cathedral and city architecture" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="38">Cathedral City Sketch</button>
+<span class="art-meta">16 Apr 2021 · Pencil on paper · Google Photos</span>
+<p class="art-cap">Dense cathedral and city architecture study.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design fish sketch" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="39" aria-label="Open larger: Fish N Steve Pencil Logo"><img src="assets/431535b842c047a4.webp" alt="Steven&#x27;s pencil fish outline containing Fish N Steve lettering" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="39">Fish N Steve Pencil Logo</button>
+<span class="art-meta">16 Apr 2021 · Pencil on spiral paper · Google Photos</span>
+<p class="art-cap">Fish outline containing Fish N Steve lettering.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design sketch fish" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="40" aria-label="Open larger: SketchBook Concept Sheet"><img src="assets/d2e9abc7d9c0b04b.webp" alt="Steven&#x27;s digital concept sheet of logo, fish and character sketches" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="40">SketchBook Concept Sheet</button>
+<span class="art-meta">9 Feb 2020 · Digital sketch (Autodesk SketchBook) · Google Photos</span>
+<p class="art-cap">Logo, fish and character concepts; app UI kept as process evidence.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design" data-era="recent" data-year="2022">
+<button type="button" class="art-open" data-i="41" aria-label="Open larger: Guantou Guoshao Logo Variants"><img src="assets/f3385ce0296be6d7.webp" alt="Steven&#x27;s two caricature logo variants with Chinese lettering" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="41">Guantou Guoshao Logo Variants</button>
+<span class="art-meta">15 Mar 2022 · Logo design · Google Photos</span>
+<p class="art-cap">Two caricature logo variants with Chinese lettering.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish sketch" data-era="unknown" data-year="">
+<button type="button" class="art-open" data-i="42" aria-label="Open larger: Shark and Figure Line Study"><img src="assets/6d4b7d2fa34feeee.webp" alt="Steven&#x27;s line studies of a shark, fish and human figure" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="42">Shark and Figure Line Study</button>
+<span class="art-meta">Date unknown · Digital line drawing · Google Photos</span>
+<p class="art-cap">Shark, fish and human figure studies.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="43" aria-label="Open larger: Golden Fish, Small Study"><img src="assets/63e9bbbf96bee9d0.webp" alt="Steven&#x27;s small digital painting of a golden fish on white" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="43">Golden Fish, Small Study</button>
+<span class="art-meta">28 May 2020 · Digital painting · Google Photos</span>
+<p class="art-cap">Small golden fish on white.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="44" aria-label="Open larger: Don&#x27;t Bully Dog Character"><img src="assets/769b9ac6637be00e.webp" alt="Steven&#x27;s dog character illustration with an anti-bullying badge" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="44">Don&#x27;t Bully Dog Character</button>
+<span class="art-meta">28 Jun 2020 · Digital character illustration · Google Photos</span>
+<p class="art-cap">Dog character with anti-bullying badge.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish design" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="45" aria-label="Open larger: No Fishing-Gun Fish"><img src="assets/d3465b7fdd2228c5.webp" alt="Steven&#x27;s illustration of a fish with a prohibition symbol over a gun" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="45">No Fishing-Gun Fish</button>
+<span class="art-meta">28 Jun 2020 · Digital illustration · Google Photos</span>
+<p class="art-cap">Fish with prohibition symbol over a gun.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="design fish" data-era="mid" data-year="2020">
+<button type="button" class="art-open" data-i="46" aria-label="Open larger: Fish N Steve Gold Logo"><img src="assets/4d94f47a902ad5d8.webp" alt="Steven&#x27;s gold Fish N Steve logo on a dark geometric ground" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="46">Fish N Steve Gold Logo</button>
+<span class="art-meta">24 Dec 2020 · Digital logo design · Google Photos</span>
+<p class="art-cap">Gold fish logo on dark geometric ground.</p></figcaption></figure>
+<figure class="artcard" data-source="google" data-themes="fish" data-era="mid" data-year="2021">
+<button type="button" class="art-open" data-i="47" aria-label="Open larger: Two Koi, Cosmic Pond"><img src="assets/90803efbd9dd141e.webp" alt="Steven&#x27;s digital painting of two koi in luminous cosmic water" loading="lazy"></button>
+<figcaption><button type="button" class="art-title" data-i="47">Two Koi, Cosmic Pond</button>
+<span class="art-meta">27 May 2021 · Digital painting · Google Photos</span>
+<p class="art-cap">Two koi in luminous cosmic water.</p></figcaption></figure>
+  </div>
+  <button type="button" class="btn" id="artMore">Show more artworks ↓</button>
+  <p class="note">Instagram selection checked December 2026 across 167 posts/reels, 405 highlight-story items and 274 archived posts, plus a 1,000-item sample of the older story archive; captions are Steven's own, trimmed of hashtag walls, and dates are post dates. Google Photos selection: 24 kept from 30 downloaded artworks — duplicates of Instagram pieces (the golden-fish bubble painting, “Swag Boss”), a duplicate crop/variant, and private face sketches were excluded, so nothing shows twice. Google Photos dates come from filenames where available; undated pieces say so. The full Instagram archive lives at <a href="https://www.instagram.com/steven611com/" target="_blank" rel="noopener">@steven611com ↗</a></p>
+</div></section>
+
+<section id="food"><div class="wrap reveal">
+  <div class="split rev">
+    <div class="media"><img loading="lazy" decoding="async" src="assets/59c9e02ddd7401f5.webp" alt="Painterly illustration of a sushi chef's hands shaping nigiri at a dark wooden counter, lantern light, a koi pond through the window"></div>
+    <div>
+      <p class="kicker">Food craft · the chef years</p>
+      <h2>Hands that <em>feed.</em></h2>
+      <p class="lede">Food is not a side hobby in this archive. Three recipe albums, 78 sushi plates, gelatin art, a beverage licence — craft as a social language, spoken fluently.</p>
+      <div class="stats">
+        <div class="stat"><b>78</b><span>plates in “Sushi I Made”</span></div>
+        <div class="stat"><b>22 + 15</b><span>cookbook &amp; recipe-book entries</span></div>
+        <div class="stat"><b>18</b><span>gelatin art workshop pieces, 2023</span></div>
+        <div class="stat"><b>8</b><span>videos in the YouTube Cookbook playlist</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="works">
+    <article class="work"><span class="yr">2019–2021 · Chef era</span><h3>Sushi &amp; hospitality</h3><p>Work uniform, sushi counter, Chinese study, solo food documentation. Restaurant Management diploma, Liu Hsin Senior High, 2021.</p></article>
+    <article class="work"><span class="yr">2020 · Licensed</span><h3>Beverage preparation</h3><p>Class C Beverage Preparation technician licence, effective 7 September 2020.</p></article>
+    <article class="work"><span class="yr">2023 · Workshop</span><h3>Gelatin art</h3><p>Flowers suspended in gelatin — patience you can eat. Training documented piece by piece.</p></article>
+  </div>
+  <p class="credit">Section image is a painterly interpretation; the plates themselves are in the albums above.</p>
+</div></section>
+
+<section id="games" class="band"><div class="wrap reveal">
+  <p class="kicker">Games &amp; interactive works</p>
+  <h2>The pond you can <em>play in.</em></h2>
+  <p class="lede"><a href="https://www.stevens.games/" target="_blank" rel="noopener">Stevens.games</a> — 29 free, no-login classroom games on an isometric pond, built landscape-first for smartboards, with teacher guides and a live artboard. Eight featured; every one made so a shy student can risk speaking. <b>Tap any card below to play that game.</b></p>
+  <div class="media" style="margin-top:36px"><img loading="lazy" decoding="async" src="assets/f7ba4003529caeec.webp" alt="Painted watercolor animal cards — koi, turtle, frog, dragonfly, egret and firefly — floating above a lantern-lit river at dusk"></div>
+  <p class="credit">Lantern River Relay animal cards — painted-card concept, December 2026. Real animals, not emoji.</p>
+  <a class="work game-flag" href="https://www.stevens.games/" target="_blank" rel="noopener"><span class="yr">Flagship · 29 games</span><h3>Stevens.games — the whole pond</h3><p>Directory, teacher guides, live artboard. Free, no login, ever. Or tap any game below and land straight in it.</p><span class="go">Enter the pond ↗</span></a>
+  <div class="game-grid" aria-label="All 29 games, each linking to its own game">
+    <a class="game-tile" href="https://www.stevens.games/games/lantern-river-relay/" target="_blank" rel="noopener" aria-label="Play Lantern River Relay on stevens.games"><span class="tag hot">Newest · Dec 2026</span><h3>Lantern River Relay</h3><p>A 40-minute whole-class voyage: lantern boats, vocabulary, sentence bridges, speaking courage, cooperative finale.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/classroom-feud/" target="_blank" rel="noopener" aria-label="Play Classroom Feud on stevens.games"><span class="tag hot">Featured</span><h3>Classroom Feud</h3><p>The whole-class game-show board — the strongest teacher surface in the pond.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/castle-wars/" target="_blank" rel="noopener" aria-label="Play Castle Wars on stevens.games"><span class="tag hot">Featured</span><h3>Castle Wars</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/extreme-tic-tac-toe/" target="_blank" rel="noopener" aria-label="Play Extreme Tic-Tac-Toe on stevens.games"><span class="tag hot">Featured</span><h3>Extreme Tic-Tac-Toe</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/touch-canvas/" target="_blank" rel="noopener" aria-label="Play TouchCanvas on stevens.games"><span class="tag hot">Featured</span><h3>TouchCanvas</h3><p>A live artboard and communication canvas — drawing as a way to answer when words won't come yet.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/draw-your-monster/" target="_blank" rel="noopener" aria-label="Play Draw Your Monster on stevens.games"><span class="tag hot">Featured</span><h3>Draw Your Monster</h3><p>Descriptive language becomes a creature: say it, build it, meet it.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/ninas-math/" target="_blank" rel="noopener" aria-label="Play Nina's Math on stevens.games"><span class="tag hot">Featured</span><h3>Nina's Math</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/treasure-trail/" target="_blank" rel="noopener" aria-label="Play Treasure Trail on stevens.games"><span class="tag hot">Featured</span><h3>Treasure Trail</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/chainbreak-zen/" target="_blank" rel="noopener" aria-label="Play Chainbreak Zen on stevens.games"><span class="tag hot">Featured</span><h3>Chainbreak Zen</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/among-us-english/" target="_blank" rel="noopener" aria-label="Play Space Impostors English on stevens.games"><span class="tag">Play</span><h3>Space Impostors English</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/fruit-animal/" target="_blank" rel="noopener" aria-label="Play Fruit Friends on stevens.games"><span class="tag">Play</span><h3>Fruit Friends</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/king-of-taiwan/" target="_blank" rel="noopener" aria-label="Play King of Taiwan on stevens.games"><span class="tag">Play</span><h3>King of Taiwan</h3><p>Taiwan strategy for the classroom — geography with stakes.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/king-of-indonesia/" target="_blank" rel="noopener" aria-label="Play King of Indonesia on stevens.games"><span class="tag">Play</span><h3>King of Indonesia</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/memory-match/" target="_blank" rel="noopener" aria-label="Play Steven's Memory Match on stevens.games"><span class="tag">Play</span><h3>Steven's Memory Match</h3><p>Custom-word memory game: the teacher's vocabulary, the class's game.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/my-morse/" target="_blank" rel="noopener" aria-label="Play MyMorse on stevens.games"><span class="tag">Play</span><h3>MyMorse</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/weather-war/" target="_blank" rel="noopener" aria-label="Play Weather War on stevens.games"><span class="tag">Play</span><h3>Weather War</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/gift-war/" target="_blank" rel="noopener" aria-label="Play Gift War on stevens.games"><span class="tag">Play</span><h3>Gift War</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/sishu-battle-war/" target="_blank" rel="noopener" aria-label="Play Sishu Battle War on stevens.games"><span class="tag">Play</span><h3>Sishu Battle War</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/wanli-sishu-builder/" target="_blank" rel="noopener" aria-label="Play Wanli Sishu Builder on stevens.games"><span class="tag">Play</span><h3>Wanli Sishu Builder</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/run-run-rabbit/" target="_blank" rel="noopener" aria-label="Play Run Run Rabbit on stevens.games"><span class="tag">Play</span><h3>Run Run Rabbit</h3><p>Two-team dice board game — noise, luck, and English shouted happily.</p><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/run-run-rabbit-3d/" target="_blank" rel="noopener" aria-label="Play Run Run Rabbit 3D on stevens.games"><span class="tag">Play</span><h3>Run Run Rabbit 3D</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/animal-sketcher/" target="_blank" rel="noopener" aria-label="Play Animal Sketcher on stevens.games"><span class="tag">Play</span><h3>Animal Sketcher</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/bus-sketcher/" target="_blank" rel="noopener" aria-label="Play Bus Sketcher on stevens.games"><span class="tag">Play</span><h3>Bus Sketcher</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/warship-battle/" target="_blank" rel="noopener" aria-label="Play Warship Battle on stevens.games"><span class="tag">Play</span><h3>Warship Battle</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/pirates-of-nusantara/" target="_blank" rel="noopener" aria-label="Play Pirates of Nusantara on stevens.games"><span class="tag">Play</span><h3>Pirates of Nusantara</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/brooder-sanctuary/" target="_blank" rel="noopener" aria-label="Play Brooder Sanctuary on stevens.games"><span class="tag">Play</span><h3>Brooder Sanctuary</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/sishu-quiet-campus/" target="_blank" rel="noopener" aria-label="Play Sishu Quiet Campus on stevens.games"><span class="tag">Play</span><h3>Sishu Quiet Campus</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/kikis-turtle/" target="_blank" rel="noopener" aria-label="Play Kiki's Turtle on stevens.games"><span class="tag">Play</span><h3>Kiki's Turtle</h3><span class="play">Play ↗</span></a>
+    <a class="game-tile" href="https://www.stevens.games/games/the-big-picture/" target="_blank" rel="noopener" aria-label="Play The Big Picture on stevens.games"><span class="tag">Play</span><h3>The Big Picture</h3><span class="play">Play ↗</span></a>
+  </div>
+  <p class="note">Plus Zen Aquarium, an interactive-art piece from 2026: a wordless top-view whale over parallax cliffs and corals — drag to guide her, tap for ripples; she rolls, breathes, spouts.</p>
+</div></section>
+
+<section id="music"><div class="wrap reveal">
+  <div class="split">
+    <div>
+      <p class="kicker">Music &amp; performance</p>
+      <h2>Hearing it <em>before seeing it.</em></h2>
+      <p class="lede">Classical guitar and chord accompaniment, singing in English, Mandarin and Taiwanese. A Teresa Teng Singing Competition finalist (OCAC, 2020) who still rehearses like the song matters — because it does.</p>
+      <div class="stats">
+        <div class="stat"><b>1,430</b><span>plays — “I sing MY WAY my way” reel</span></div>
+        <div class="stat"><b>1,422</b><span>plays — the guitar-return reel</span></div>
+        <div class="stat"><b>1,303</b><span>plays — Karen Carpenter tribute</span></div>
+        <div class="stat"><b>34</b><span>videos in the YouTube Music playlist</span></div>
+      </div>
+      <div class="cta" style="margin-top:26px">
+        <a class="btn solid" href="https://www.instagram.com/steven611com/" target="_blank" rel="noopener">Hear the reels ↗</a>
+        <a class="btn" href="https://www.youtube.com/@fishnsteve" target="_blank" rel="noopener">Music on YouTube ↗</a>
+      </div>
+    </div>
+    <div>
+      <div class="media"><img loading="lazy" decoding="async" src="assets/2c6d955381a98e35.webp" alt="Painterly illustration of a guitarist singing on a small warm stage, koi fish swimming through the air as musical notes"></div>
+      <p class="credit">Painterly interpretation. Performances live on Instagram and YouTube; an application to the 黃潘培古典吉他合奏團 (huáng pān péi gǔdiǎn jítā hézòu tuán) classical guitar ensemble was submitted December 2026 — in progress, not yet a membership.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="writing" class="band"><div class="wrap reveal">
+  <p class="kicker">Writing · research · translation</p>
+  <h2>The pond, <em>written down.</em></h2>
+  <div class="quote">“The pond above the platform” — a December day of backfill work, fixed games, an open thesis, and the train home.<small>Latest journal · 16 December 2026</small></div>
+  <div class="works">
+    <a class="work" href="https://fishnsteveartworks.blogspot.com/2026/12/the-pond-above-platform.html" target="_blank" rel="noopener"><span class="yr">Journal · Dec 2026</span><h3>The Pond Above the Platform</h3><p>First-person story: Kaohsiung backfill, the job hunt, the pond repaired, January ahead.</p><span class="go">Read it ↗</span></a>
+    <a class="work" href="https://fishnsteveartworks.blogspot.com/" target="_blank" rel="noopener"><span class="yr">Long-running</span><h3>Fish N Steve Random Journal</h3><p>The Blogger archive — artworks and journal entries across the years.</p><span class="go">Browse the journal ↗</span></a>
+    <article class="work"><span class="yr">Research · in progress</span><h3>The thesis</h3><p><i>Gamification and Low-Stakes Learning in Primary EdTech</i> — a qualitative case study of Stevens.games, affective anxiety, and willingness to communicate. Chapters 1–3 due January 2027.</p></article>
+    <article class="work"><span class="yr">Academic · Dec 2026</span><h3>Qualitative presentation</h3><p>Chapters 20–21, 33 slides, presented with his group on 26 December 2026 — in English, Chinese, and pinyin.</p></article>
+    <article class="work"><span class="yr">Translation · 2026</span><h3>Yoga anatomy, translated</h3><p>A 30-hour anatomy and kinetics handout carried from English into Traditional Chinese, pinyin throughout — for Sunday yoga.</p></article>
+    <article class="work"><span class="yr">2013 → · Diary</span><h3>#lifeislike</h3><p>Eleven existential one-liners and counting, plus 61 Deep Shorts. Philosophy in the feed, comedy in the delivery.</p></article>
+  </div>
+</div></section>
+
+<section id="credentials"><div class="wrap reveal">
+  <p class="kicker">Credentials · languages · field work</p>
+  <h2>Proof, <em>with dates.</em></h2>
+  <p class="lede">Everything below is dated and stated exactly as it stands — historical scores labelled historical, in-progress things labelled in progress.</p>
+  <p class="phone-hint">Tap a credential to expand it · swipe the schools below</p>
+  <table>
+    <thead><tr><th>Credential</th><th>When</th><th>Standing</th></tr></thead>
+    <tbody>
+      <tr><td>TOEIC Listening &amp; Reading — 990, perfect score</td><td><span class="when">25 Feb 2023</span></td><td>Historical score; past ETS 2-year validation</td></tr>
+      <tr><td>TOEIC Writing — 200, perfect score</td><td><span class="when">12 Feb 2023</span></td><td>Historical score; past ETS validation</td></tr>
+      <tr><td>TOEFL ITP — 637 (C1)</td><td><span class="when">7 May 2023</span></td><td>Historical score; past ETS validation</td></tr>
+      <tr><td>Linguaskill — 180+ (C1), five times</td><td><span class="when">2023 era</span></td><td>Historical results</td></tr>
+      <tr><td>ELTA — 1,008 documented teaching sessions across 8 ELTA schools (11 schools taught in all, with the 2021–22 high schools and Hope Cram School 2024–25): 7 elementary (Jiǔfènzǐ <span class="zh" lang="zh-Hant">九份子國中小</span>, Gōngchéng <span class="zh" lang="zh-Hant">公誠國小</span>, Xǐshù <span class="zh" lang="zh-Hant">喜樹國小</span>, Shěnggōng <span class="zh" lang="zh-Hant">省躬國小</span>, Àimén <span class="zh" lang="zh-Hant">隘門國小</span>, Nèi'ǎn <span class="zh" lang="zh-Hant">內垵國小</span>, Běiliáo <span class="zh" lang="zh-Hant">北寮國小</span>) and 1 junior high (Yùjǐng <span class="zh" lang="zh-Hant">玉井國中</span>)</td><td><span class="when">Aug 2024 – Jun 2026</span></td><td>Certificated; Fulbright Taiwan MOE × FSE training 2023–2025</td></tr>
+      <tr><td>Huádé Gōngjiā <span class="zh" lang="zh-Hant">華德工家</span> — English teaching at a vocational high school, commissioned through Kun Shan University <span class="zh" lang="zh-Hant">通識中心</span> as a freshman side gig</td><td><span class="when">Oct – Nov 2021</span></td><td>Pre-ELTA high-school teaching</td></tr>
+      <tr><td>Kun Shan University of Technology — student lecturer for English Presentation, while a first-year student</td><td><span class="when">Dec 2021 – Jan 2022</span></td><td>University lecturer role as a freshman</td></tr>
+      <tr><td>Yùdé Gōngjiā <span class="zh" lang="zh-Hant">育德工家</span> — English teaching at a vocational high school, commissioned through Kun Shan University as a freshman side gig</td><td><span class="when">Feb – May 2022</span></td><td>Pre-ELTA high-school teaching</td></tr>
+      <tr><td>120-hour TESOL/TEFL, World TESOL Academy</td><td><span class="when">9 Mar 2023</span></td><td>Online certificate</td></tr>
+      <tr><td>OCAC life-guidance counselor</td><td><span class="when">2023 &amp; 2024 summers</span></td><td>Excellent performance noted</td></tr>
+      <tr><td>Teresa Teng Singing Competition — finalist</td><td><span class="when">7 Oct 2020</span></td><td>OCAC overseas compatriot students</td></tr>
+      <tr><td>J.TEST Japanese — Level D, 554/700</td><td><span class="when">Sep 2024</span></td><td>Not JLPT; stated as J.TEST</td></tr>
+      <tr><td>Beverage Preparation technician, Class C</td><td><span class="when">7 Sep 2020</span></td><td>Licensed</td></tr>
+      <tr><td>Restaurant Management diploma, Liu Hsin Senior High</td><td><span class="when">30 Jun 2021</span></td><td>Vocational foundation</td></tr>
+      <tr><td>Kun Shan University of Technology — extension studies, weekend classes; taking year-one MBA courses</td><td><span class="when">Ongoing</span></td><td>TOCFL on 9 Jan 2027 toward MBA enrollment; no degree claimed yet</td></tr>
+      <tr><td>KSU awards — English learning points 1st; Yushan brand-marketing 1st; national low-carbon creative marketing 佳作 (jiāzuò)</td><td><span class="when">2022–2023</span></td><td>Certificated</td></tr>
+      <tr><td>CBCT compassion training, foundation course</td><td><span class="when">3 Mar 2026</span></td><td>Completed</td></tr>
+    </tbody>
+  </table>
+  <div class="panel" style="margin-top:28px">
+    <h3>Schools <em>served</em></h3>
+    <p class="sub2">11 schools in all — 2 vocational high schools in 2021–22 (pre-ELTA, via Kun Shan) + 7 elementary + 1 junior high as ELTA + Hope Cram School, Longtian (2024–25) · 1,008 documented ELTA sessions · plus Kun Shan University student lecturer</p>
+    <div class="chips">
+      <span class="chip"><b>1</b> Huádé Gōngjiā <span class="zh" lang="zh-Hant">華德工家</span> · Oct–Nov 2021</span>
+      <span class="chip"><b>2</b> Yùdé Gōngjiā <span class="zh" lang="zh-Hant">育德工家</span> · Feb–May 2022</span>
+      <span class="chip"><b>3</b> Jiǔfènzǐ <span class="zh" lang="zh-Hant">九份子國中小</span></span>
+      <span class="chip"><b>4</b> Gōngchéng <span class="zh" lang="zh-Hant">公誠國小</span></span>
+      <span class="chip"><b>5</b> Xǐshù <span class="zh" lang="zh-Hant">喜樹國小</span></span>
+      <span class="chip"><b>6</b> Shěnggōng <span class="zh" lang="zh-Hant">省躬國小</span></span>
+      <span class="chip"><b>7</b> Àimén <span class="zh" lang="zh-Hant">隘門國小</span></span>
+      <span class="chip"><b>8</b> Nèi'ǎn <span class="zh" lang="zh-Hant">內垵國小</span></span>
+      <span class="chip"><b>9</b> Běiliáo <span class="zh" lang="zh-Hant">北寮國小</span></span>
+      <span class="chip"><b>10</b> Yùjǐng Junior High <span class="zh" lang="zh-Hant">玉井國中</span></span>
+      <span class="chip warn"><b>★</b> Kun Shan University — student lecturer, English Presentation · Dec 2021–Jan 2022</span>
+    </div>
+  </div>
+  <div class="works">
+    <article class="work"><span class="yr">Languages</span><h3>Four waters, spoken</h3><p>Indonesian (home), English (tested to the ceiling), Mandarin (working, teaching, translating), Japanese (J.TEST D). Korean on Duolingo, a 1,000+ day streak — a hobby, stated as one.</p></article>
+    <article class="work"><span class="yr">Field engineering</span><h3>Smart hands, steady head</h3><p>AECOM IT backfill and field work across Kaohsiung and Tainan: access-point installs, router and UPS work, OS imaging, server-room care. Basic switch/console/RJ45 with instruction — no invented certificates.</p></article>
+    <article class="work"><span class="yr">Teaching</span><h3>Low stakes, real speaking</h3><p>11 schools in all, plus a university lecturer role. It began freshman year, 2021–22, commissioned through Kun Shan: Huádé Gōngjiā 華德工家 (Oct–Nov 2021), student lecturer for English Presentation at Kun Shan itself (Dec 2021–Jan 2022), then Yùdé Gōngjiā 育德工家 (Feb–May 2022). Later, 1,008 ELTA sessions across 8 more schools — 7 elementary (Jiǔfènzǐ 九份子國中小, Gōngchéng 公誠國小, Xǐshù 喜樹國小, Shěnggōng 省躬國小, Àimén 隘門國小, Nèi'ǎn 內垵國小, Běiliáo 北寮國小) and Yùjǐng Junior High 玉井國中. The games and the thesis both grew from watching anxiety melt when the stakes drop.</p></article>
+  </div>
+  <p class="note">Availability note: as a student, term-time work is capped at 20 hours per week — stated plainly so any collaboration starts honest.</p>
+</div></section>
+
+<section id="social" class="band"><div class="wrap reveal">
+  <p class="kicker">Social · the public pond</p>
+  <h2>Where the fish <em>surfaces.</em></h2>
+  <p class="lede">Snapshots from mid-December 2026. The audience mirrors the life: Tainan first, then Singapore, Medan and Jakarta — a Taiwan–Singapore–Indonesia triangle.</p>
+  <div class="social">
+    <a class="soc" href="https://www.youtube.com/@fishnsteve" target="_blank" rel="noopener"><span class="plat">YouTube · since 2012</span><b>1,471</b><p><span class="handle">Fish N Steve @fishnsteve</span><br>392 subscribers · 432,351 views. Deep Shorts, Music, Life in Taiwan, Cookbook, Life in Japan.</p></a>
+    <a class="soc" href="https://www.instagram.com/steven611com/" target="_blank" rel="noopener"><span class="plat">Instagram · since 2013</span><b>432</b><p><span class="handle">@steven611com</span><br>140 posts, 25 highlight collections. Art, guitar, existential diary. Best reel: 3,500 plays.</p></a>
+    <a class="soc" href="https://stevens.games" target="_blank" rel="noopener"><span class="plat">Stevens.games</span><b>29</b><p><span class="handle">stevens.games</span><br>Free classroom games, 8 featured, teacher guides, live artboard. No login.</p></a>
+    <a class="soc" href="https://fishnsteveartworks.blogspot.com/" target="_blank" rel="noopener"><span class="plat">Blogger</span><b>✎</b><p><span class="handle">Fish N Steve Random Journal</span><br>Artworks and journal entries; latest: “The Pond Above the Platform,” Dec 2026.</p></a>
+  </div>
+  <p class="note">What travels: English teaching, guitar and singing, existential art. Stories make intimacy; reels meet strangers; the pond is where they land.</p>
+</div></section>
+
+<section id="timeline"><div class="wrap reveal">
+  <p class="kicker">Timeline</p>
+  <h2>The river, <em>year by year.</em></h2>
+  <ul class="tl">
+    <li><span class="y">2011–2012</span><p>The archive begins. <b>Fish N Steve</b> surfaces on YouTube, 28 September 2012.</p></li>
+    <li><span class="y">2013</span><p>Instagram diary opens — drawings, fish, <b>#lifeislike</b>. “For the people around me.”</p></li>
+    <li><span class="y">2018–2021</span><p>Taiwan hospitality years: restaurant management, beverage licence, <b>78 sushi plates</b>, Teresa Teng finalist, diploma.</p></li>
+    <li><span class="y">2021–2022</span><p>Freshman at Kun Shan, already teaching: commissioned through the university to <b>Huádé Gōngjiā 華德工家</b> (Oct–Nov 2021), <b>student lecturer for English Presentation at Kun Shan itself</b> (Dec 2021–Jan 2022), then <b>Yùdé Gōngjiā 育德工家</b> (Feb–May 2022) — long before ELTA.</p></li>
+    <li><span class="y">2022–2023</span><p>Kun Shan awards; English tested to the ceiling — <b>TOEIC 990</b>, Writing 200, TOEFL ITP 637; TESOL.</p></li>
+    <li><span class="y">2023–2024</span><p>OCAC counselor summers; gelatin art; J.TEST Japanese; ELTA sessions begin accumulating toward <b>1,008</b>.</p></li>
+    <li><span class="y">2025–2026</span><p><b>Stevens.games</b> grows to 29 games; the classroom pond becomes a qualitative thesis; yoga anatomy translated.</p></li>
+    <li><span class="y">Dec 2026</span><p>Lantern River Relay, Zen Aquarium, the platform journal, ensemble application, presentation rehearsed.</p></li>
+    <li><span class="y">Jan 2027 →</span><p>TOCFL, thesis chapters 1–3, next water. <b>The fish keeps swimming.</b></p></li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="big">philosophy and comedy,<br><em>with a fish.</em></div>
+  <p>Fish N Steve · Tainan, Taiwan · <a href="https://stevens.games" target="_blank" rel="noopener">stevens.games</a> · <a href="https://www.instagram.com/steven611com/" target="_blank" rel="noopener">@steven611com</a> · <a href="https://www.youtube.com/@fishnsteve" target="_blank" rel="noopener">@fishnsteve</a></p>
+  <p class="credit">Compiled December 2026 from Steven's own archives. Counts and metrics are dated snapshots. The Art gallery shows Steven's actual artworks from his Instagram and Google Photos; a few other section images are painterly interpretations, credited where they appear.</p>
+</div></footer>
+
+
+<div class="life-gallery" id="lifeGallery" role="dialog" aria-modal="true" aria-labelledby="lgTitle">
+  <div class="lg-top"><h3 id="lgTitle"></h3><span class="lg-count" id="lgCount"></span><button type="button" class="lb-btn" id="lgClose">✕ Close</button></div>
+  <p class="lg-note" id="lgNote"></p>
+  <div class="lg-scroll" id="lgScroll"><div class="splurt-grid" id="lgGrid"></div></div>
+</div>
+
+<div class="sec-nav" id="secNav" aria-label="Jump between sections">
+  <button type="button" class="sec-btn" id="secPrev" aria-label="Previous section" title="Previous section">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5 8 12l6.5 7"/></svg>
+  </button>
+  <button type="button" class="sec-toggle" id="secToggle" aria-expanded="false" aria-label="Show section menu" title="Sections"><i aria-hidden="true"></i></button>
+  <button type="button" class="sec-btn" id="secNext" aria-label="Next section" title="Next section">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 5 6.5 7-6.5 7"/></svg>
+  </button>
+  <div class="sec-panel" id="secPanel" inert aria-hidden="true">
+    <span class="sec-name" id="secName">Story <span>1/10</span></span>
+    <div class="sec-dots" id="secDots"></div>
+    <span class="sec-progress" aria-hidden="true"><i id="secFill"></i></span>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+  <div class="lb-top"><span class="lb-count" id="lbCount"></span><button type="button" class="lb-btn" id="lbClose">✕ Close</button></div>
+  <div class="lb-stage"><img loading="lazy" decoding="async" id="lbImg" alt=""></div>
+  <div class="lb-info"><h3 id="lbTitle"></h3><span class="art-meta" id="lbMeta"></span><p id="lbCap"></p>
+  <a class="art-ig" id="lbIg" href="#" target="_blank" rel="noopener">View on Instagram ↗</a></div>
+  <div class="lb-nav"><button type="button" class="lb-btn" id="lbPrev">← Previous</button><button type="button" class="lb-btn" id="lbNext">Next →</button></div>
+</div>
+<script>
+// animated counters
+var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('[data-count]').forEach(function(el){
+  var target = +el.dataset.count;
+  if (reduced) { el.textContent = target.toLocaleString(); return; }
+  var start = null;
+  function tick(t){
+    if (!start) start = t;
+    var p = Math.min((t - start) / 1600, 1);
+    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString();
+    if (p < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+});
+// reveal on scroll
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+// animated metrics dashboard
+(function(){
+  var dash=document.getElementById('dash'); if(!dash) return;
+  // hand-drawn star systems: irregular stars on a dashed orbit line
+  dash.querySelectorAll('.starsys').forEach(function(el){
+    var n=+el.dataset.stars, pts=[[13,14],[37,9],[61,15],[85,10],[109,14]];
+    var rots=[-8,11,-14,7,-5], radii=[[8.6,3.6],[7.8,3.1],[8.9,3.8],[7.6,3.2],[8.4,3.5]];
+    var svg='<svg viewBox="0 0 122 26" aria-hidden="true"><polyline class="orbit" points="'+
+      pts.map(function(p){return p.join(',');}).join(' ')+'"/>';
+    pts.forEach(function(p,i){
+      var sp='';
+      for(var k=0;k<10;k++){
+        var r=(k%2?radii[i][1]:radii[i][0])*(1+((k*37+i*13)%5-2)*0.045);
+        var a=(rots[i]-90+k*36)*Math.PI/180;
+        sp+=(p[0]+r*Math.cos(a)).toFixed(1)+','+(p[1]+r*Math.sin(a)).toFixed(1)+' ';
+      }
+      svg+='<polygon class="st '+(i<n?'on':'off')+'" style="animation-delay:'+(i*110)+'ms" points="'+sp+'"/>';
+    });
+    el.innerHTML=svg+'</svg>';
+  });
+  function animate(){
+    dash.classList.remove('played'); void dash.offsetWidth; dash.classList.add('played');
+    dash.querySelectorAll('.bar i').forEach(function(el,i){
+      el.style.width='0';
+      setTimeout(function(){ el.style.width=el.dataset.w+'%'; }, reduced?0:120*i);
+    });
+    dash.querySelectorAll('.segs').forEach(function(row){
+      var n=+row.dataset.segs;
+      row.querySelectorAll('i').forEach(function(seg,i){
+        seg.classList.remove('on');
+        if(i<n) setTimeout(function(){ seg.classList.add('on'); }, reduced?0:150*i+100);
+      });
+    });
+    dash.querySelectorAll('.dual .dot').forEach(function(dot,i){
+      dot.style.left='0%';
+      setTimeout(function(){ dot.style.left=dot.dataset.pos+'%'; }, reduced?0:150*i);
+    });
+    dash.querySelectorAll('[data-mcount]').forEach(function(el){
+      var target=+el.dataset.mcount;
+      if(reduced){ el.textContent=target.toLocaleString(); return; }
+      var start=null;
+      function tick(t){ if(!start)start=t; var p=Math.min((t-start)/1600,1);
+        el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString();
+        if(p<1)requestAnimationFrame(tick); }
+      requestAnimationFrame(tick);
+    });
+  }
+  var played=false;
+  var dio=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting&&!played){ played=true; animate(); dio.disconnect(); } });
+  },{threshold:0.12});
+  dio.observe(dash);
+  var btn=document.getElementById('replay');
+  if(btn) btn.addEventListener('click',animate);
+})();
+
+
+// artwork gallery filters + lightbox
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.artcard'));
+  var theme='all', era='all', source='all';
+  var count=document.getElementById('artCount');
+  function apply(){
+    var n=0;
+    cards.forEach(function(c){
+      var ok=(source==='all'||c.dataset.source===source)&&(theme==='all'||c.dataset.themes.split(' ').indexOf(theme)>-1)&&(era==='all'||c.dataset.era===era);
+      c.hidden=!ok; if(ok)n++;
+    });
+    count.textContent='Showing '+n+' of '+cards.length+' artworks';
+  }
+  document.querySelectorAll('[data-source-f]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('[data-source-f]').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); source=b.dataset.sourceF; apply();
+    });
+  });
+  document.querySelectorAll('[data-theme]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('[data-theme]').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); theme=b.dataset.theme; apply();
+    });
+  });
+  document.querySelectorAll('[data-era-f]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('[data-era-f]').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); era=b.dataset.eraF; apply();
+    });
+  });
+  var lb=document.getElementById('lightbox'), img=document.getElementById('lbImg'),
+      title=document.getElementById('lbTitle'), meta=document.getElementById('lbMeta'),
+      cap=document.getElementById('lbCap'), ig=document.getElementById('lbIg'),
+      cnt=document.getElementById('lbCount'), cur=0, lastFocus=null;
+  function visible(){ return cards.filter(function(c){return !c.hidden}); }
+  function show(card){
+    var v=visible(); cur=v.indexOf(card); if(cur<0)cur=0;
+    var im=card.querySelector('img');
+    img.src=im.src; img.alt=im.alt;
+    title.textContent=card.querySelector('.art-title').textContent;
+    meta.textContent=card.querySelector('.art-meta').textContent;
+    cap.textContent=card.querySelector('.art-cap').textContent;
+    var igLink=card.querySelector('.art-ig'); ig.style.display=igLink?'':'none'; if(igLink)ig.href=igLink.href;
+    cnt.textContent=(cur+1)+' / '+v.length;
+  }
+  function open(card){ lastFocus=document.activeElement; show(card); lb.classList.add('open');
+    document.body.style.overflow='hidden'; document.getElementById('lbClose').focus(); }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow='';
+    if(lastFocus)lastFocus.focus(); }
+  function step(d){ var v=visible(); if(!v.length)return;
+    show(v[(cur+d+v.length)%v.length]); }
+  document.querySelectorAll('.art-open,.art-title').forEach(function(b){
+    b.addEventListener('click',function(){ open(cards[+b.dataset.i]); });
+  });
+  document.getElementById('lbClose').addEventListener('click',close);
+  document.getElementById('lbPrev').addEventListener('click',function(){step(-1)});
+  document.getElementById('lbNext').addEventListener('click',function(){step(1)});
+  lb.addEventListener('click',function(e){ if(e.target===lb)close(); });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')step(-1);
+    if(e.key==='ArrowRight')step(1);
+  });
+  var tx=null;
+  lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){
+    if(tx===null)return; var dx=e.changedTouches[0].clientX-tx;
+    if(Math.abs(dx)>48)step(dx<0?1:-1); tx=null;
+  },{passive:true});
+})();
+
+
+// many lives filter
+(function(){
+  var chips=document.querySelectorAll('[data-occ]'), cards=document.querySelectorAll('#occGrid .occ'),
+      count=document.getElementById('occCount');
+  chips.forEach(function(chip){ chip.addEventListener('click',function(){
+    chips.forEach(function(c){c.classList.remove('on')}); chip.classList.add('on');
+    var f=chip.dataset.occ, n=0;
+    cards.forEach(function(card){ var show=(f==='all'||card.dataset.cat===f); card.hidden=!show; if(show)n++; });
+    count.textContent = f==='all' ? 'Showing all 15 occupations' : 'Showing '+n+' of 15 occupations';
+  });});
+})();
+
+// nav highlight
+var links = {};
+document.querySelectorAll('.doors a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+var doorsEl = document.querySelector('.doors');
+var spy = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if (e.isIntersecting && links[e.target.id]) {
+      document.querySelectorAll('.doors a').forEach(function(a){ a.classList.remove('on'); });
+      var a = links[e.target.id];
+      a.classList.add('on');
+      if (window.innerWidth <= 860 && doorsEl) {
+        doorsEl.scrollTo({ left: a.offsetLeft - doorsEl.offsetLeft - (doorsEl.clientWidth - a.offsetWidth) / 2,
+          behavior: reduced ? 'auto' : 'smooth' });
+      }
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+['story','metrics','lives','art','food','games','music','writing','credentials','social'].forEach(function(id){
+  var s = document.getElementById(id); if (s) spy.observe(s);
+});
+
+// phone nav: hide scrolling down, bring back scrolling up (desktop untouched)
+(function(){
+  var nav = document.querySelector('nav'); if (!nav) return;
+  var lastY = Math.max(window.scrollY, 0), ticking = false;
+  function update(){
+    ticking = false;
+    var y = Math.max(window.scrollY, 0), dy = y - lastY;
+    if (window.innerWidth > 860 || y < 70) nav.classList.remove('nav-hidden');
+    else if (dy > 6) nav.classList.add('nav-hidden');
+    else if (dy < -6) nav.classList.remove('nav-hidden');
+    if (Math.abs(dy) > 6 || y < 70) lastY = y;
+  }
+  window.addEventListener('scroll', function(){
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', function(){
+    if (window.innerWidth > 860) nav.classList.remove('nav-hidden');
+  }, { passive: true });
+})();
+
+// phone decks / accordions / spotlight ripple (desktop untouched)
+(function(){
+  var phoneMQ = window.matchMedia('(max-width: 860px)');
+  function isPhone(){ return phoneMQ.matches; }
+
+  // story accordion — one chapter open at a time
+  var chapters = [].slice.call(document.querySelectorAll('.chapter'));
+  chapters.forEach(function(ch, i){
+    var h = ch.querySelector('h3'), p = ch.querySelector('p');
+    if (!h || !p) return;
+    p.id = 'chapter-p' + (i + 1);
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'acc-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', p.id);
+    btn.innerHTML = '<span class="acc-title">' + h.innerHTML + '</span><span class="acc-chev" aria-hidden="true">\u2304</span>';
+    ch.insertBefore(btn, h);
+    btn.addEventListener('click', function(){
+      var willOpen = !ch.classList.contains('open');
+      chapters.forEach(function(c){
+        c.classList.remove('open');
+        var b = c.querySelector('.acc-toggle');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (willOpen){ ch.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+  if (chapters[0]){
+    chapters[0].classList.add('open');
+    var fb = chapters[0].querySelector('.acc-toggle');
+    if (fb) fb.setAttribute('aria-expanded', 'true');
+  }
+
+  // many lives — tap a card to expand its story
+  document.querySelectorAll('#occGrid .occ').forEach(function(card){
+    var body = card.querySelector('.body');
+    if (!body) return;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'occ-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.textContent = 'Read this life \u2304';
+    body.appendChild(btn);
+    function toggle(){
+      var open = card.classList.toggle('expanded');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Close \u2191' : 'Read this life \u2304';
+    }
+    btn.addEventListener('click', function(e){ e.stopPropagation(); toggle(); });
+    card.addEventListener('click', function(){ if (isPhone()) toggle(); });
+  });
+
+  // text cards — tap to expand (link cards keep their link)
+  document.querySelectorAll('.work').forEach(function(card){
+    if (card.tagName === 'A') return;
+    var more = document.createElement('span');
+    more.className = 'work-more';
+    more.textContent = 'Tap to expand \u2304';
+    card.appendChild(more);
+    card.addEventListener('click', function(e){
+      if (!isPhone() || e.target.closest('a')) return;
+      var open = card.classList.toggle('expanded');
+      more.textContent = open ? 'Tap to close \u2191' : 'Tap to expand \u2304';
+    });
+  });
+
+  // credentials — tap-expand chips, one open at a time
+  var rows = [].slice.call(document.querySelectorAll('#credentials tbody tr'));
+  rows.forEach(function(row){
+    var first = row.querySelector('td');
+    if (!first) return;
+    var span = document.createElement('span');
+    span.className = 'cred-title';
+    while (first.firstChild) span.appendChild(first.firstChild);
+    first.appendChild(span);
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'cred-btn';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', 'Expand credential details');
+    btn.innerHTML = '<span aria-hidden="true">\u2304</span>';
+    first.appendChild(btn);
+    row.addEventListener('click', function(){
+      if (!isPhone()) return;
+      var willOpen = !row.classList.contains('open');
+      rows.forEach(function(r){
+        r.classList.remove('open');
+        var b = r.querySelector('.cred-btn');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (willOpen){ row.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  // deck progress bars
+  function deckProgress(container, fill, pos){
+    function update(){
+      var cards = [].slice.call(container.children).filter(function(c){ return !c.hidden; });
+      if (!cards.length) return;
+      var step = cards[0].offsetWidth + 14;
+      var idx = Math.max(0, Math.min(cards.length - 1, Math.round(container.scrollLeft / step)));
+      if (fill) fill.style.width = ((idx + 1) / cards.length * 100) + '%';
+      if (pos) pos.textContent = (idx + 1) + ' / ' + cards.length;
+    }
+    var ticking = false;
+    container.addEventListener('scroll', function(){
+      if (!ticking){ ticking = true; requestAnimationFrame(function(){ ticking = false; update(); }); }
+    }, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+    return update;
+  }
+  var occGrid = document.getElementById('occGrid');
+  var occUpdate = occGrid ? deckProgress(occGrid, document.getElementById('occFill'), document.getElementById('occPos')) : null;
+  document.querySelectorAll('[data-occ]').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      if (occGrid) occGrid.scrollLeft = 0;
+      if (occUpdate) setTimeout(occUpdate, 30);
+    });
+  });
+  document.querySelectorAll('.works').forEach(function(deck){
+    var prog = document.createElement('div');
+    prog.className = 'deck-progress';
+    prog.innerHTML = '<span class="deck-track"><i></i></span><span>Swipe \u2192</span>';
+    deck.parentNode.insertBefore(prog, deck.nextSibling);
+    deckProgress(deck, prog.querySelector('i'), null);
+  });
+
+  // art — phone shows 12 at a time, filters reset the count
+  var artCards = [].slice.call(document.querySelectorAll('.artcard'));
+  var artCount = document.getElementById('artCount');
+  var artMore = document.getElementById('artMore');
+  var eligible = artCards.slice(), limit = 12;
+  function renderArt(){
+    if (!artMore) return;
+    if (!isPhone()){
+      eligible.forEach(function(c){ c.hidden = false; });
+      return;
+    }
+    eligible.forEach(function(c, i){ c.hidden = i >= limit; });
+    var shown = Math.min(limit, eligible.length);
+    if (artCount) artCount.textContent = 'Showing ' + shown + ' of ' + eligible.length + ' artworks' +
+      (eligible.length < artCards.length ? ' (filtered from ' + artCards.length + ')' : '');
+    if (eligible.length <= 12){ artMore.style.display = 'none'; }
+    else {
+      artMore.style.display = '';
+      artMore.textContent = limit >= eligible.length ? 'Show first 12 \u2191' :
+        'Show more artworks \u2193 (' + (eligible.length - shown) + ' more)';
+    }
+  }
+  if (artMore){
+    artMore.addEventListener('click', function(){
+      if (limit >= eligible.length){
+        limit = 12; renderArt();
+        var art = document.getElementById('art');
+        if (art) art.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+      } else { limit += 12; renderArt(); }
+    });
+    document.querySelectorAll('[data-source-f],[data-theme],[data-era-f]').forEach(function(b){
+      b.addEventListener('click', function(){
+        limit = 12;
+        eligible = artCards.filter(function(c){ return !c.hidden; });
+        renderArt();
+      });
+    });
+    renderArt();
+    if (phoneMQ.addEventListener) phoneMQ.addEventListener('change', function(){
+      if (!isPhone() && artCount) artCount.textContent = 'Showing ' + eligible.length + ' of ' + artCards.length + ' artworks';
+      renderArt();
+    });
+  }
+
+  // spotlight glow + pond ripple where the finger lands
+  document.querySelectorAll('.chapter,.occ,.work,.soc,.panel,.stat').forEach(function(card){
+    function place(e){
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      return r;
+    }
+    card.addEventListener('pointermove', function(e){
+      if (isPhone()){ place(e); card.classList.add('spot-on'); }
+    }, { passive: true });
+    card.addEventListener('pointerdown', function(e){
+      if (!isPhone()) return;
+      var r = place(e);
+      card.classList.add('spot-on');
+      if (reduced) return;
+      var rip = document.createElement('span');
+      rip.className = 'ripple';
+      rip.style.left = (e.clientX - r.left) + 'px';
+      rip.style.top = (e.clientY - r.top) + 'px';
+      card.appendChild(rip);
+      setTimeout(function(){ rip.remove(); }, 800);
+    }, { passive: true });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function(ev){
+      card.addEventListener(ev, function(){
+        setTimeout(function(){ card.classList.remove('spot-on'); }, 260);
+      }, { passive: true });
+    });
+  });
+})();
+
+// many lives — tap Burst open, real photos splurt out
+(function(){
+  // [caption, isProxy] per photo; files are assets/lives/<life>/NN.jpg in this order
+  var LIVES = {
+    elta:{photos:[["Steven alone, headset on, empty classroom · 2023"],["Blackboard career drawings · 2024"],["Lunch-vocabulary worksheet · 2023"],["Classroom series sketch · 2026"],["Empty ELTA gathering classroom · Dec 2025"],["Shadow-puppet museum sign · Dec 2025"],["Sishu school-introduction worksheet, blank"],["ELTA certificate of service · 2025"],["ELTA joint-site training certificate · 2025–26"]]},
+    highschool:{photos:[["Steven with guitar in an empty classroom, Dec 2021 — not Huádé/Yùdé proof",1],["“Ready to teach”, 2016 — before the high-school posts",1]],
+      note:"No photo of the Huádé 華德 / Yùdé 育德 posts themselves has surfaced yet — these two are labelled proxies from that teaching world."},
+    lecturer:{photos:[["English practice at Kun Shan, Jun 2022",1],["Easy IG Vocab at Kun Shan, Jun 2022",1],["Kun Shan English-resume award — English at Kun Shan, not the lecture itself",1]],
+      note:"No photo of the Dec 2021–Jan 2022 English Presentation Workshop itself yet — labelled proxies only."},
+    hope:{photos:[],note:""},
+    engineer:{photos:[["L1 → L2 engineer — the desk"],["Inside a machine room"],["Label printer, console-cable kit — wish me luck"],["Server cabling and the label printer"],["Five T33G at once"]]},
+    sushi:{photos:[["The long buffet sushi counter · 2021"],["Sushi roll trays · Feb 2021"],["Art handroll rolls · 2021"],["Inari sushi platter · May 2021"],["Chef whites, mirror selfie"],["Chef-assistant whites — his caption calls it a cosplay debut · 2023"],["Drawing a Ganko Sushi coworker, bored at work · 2017"]],
+      note:"First draft. The cutting-octopus shot is still hiding in the “Sushi I Made” album — to be added when it's fished out."},
+    beverage:{photos:[["Gelatin flower in a glass bowl — “Stevenia”"],["Mint-lemon cocktail pitcher · 2017"],["Sago desserts, taro milk, coffee"],["First homemade edible sugar-rose sculpture · 2016"],["Drink glasses on service trays"],["Tiramisu recipe thumbnail"],["Espresso machine, barista sketch · 2018"],["Recipe illustration, fish bowl"],["Recipe sketchbook pages"],["Restaurant-management academic award"]]},
+    yoga:{photos:[["KRIIS studio — the translator's laptops, empty mats"]]},
+    guitar:{photos:[["“I sing MY WAY my way”"],["Going back to playing — hooded portrait"],["Guitar under the gazebo, above the pond · 2018"],["Quarantine Medley, masked · 2020"],["Trémolo hand, close up"],["English singing competition award"]]},
+    ocac:{photos:[["2023 觀摩團 guānmó tuán — Steven masked at the exhibition"],["2023 觀摩團 — exhibition hall, lion dance"],["2023 觀摩團 — exhibition hall"],["2023 觀摩團 — museum hall, the group from afar"],["2024 語言班 yǔyán bān — Steven solo"],["2023 觀摩團輔導員 — counselor service proof"],["2024 語文班輔導員 — counselor service proof"]],
+      note:"First-draft crops from Steven's own screenshots — 觀摩團 Jun 2023, 語言班 Jul 2024. Student close-ups stay out; full-size originals can swap in."},
+    secretary:{photos:[["The director gifted him a Logitech Pebble mouse · Jan 2023"],["Guitar in the office, Oct 2022 — office life, not desk work",1],["Guitar hands, marketing-department office · 2022",1]]},
+    games:{photos:[["Stevens classroom games, on the laptop"],["“New game coming up” — Battleship, school edition"],["The pond game, on tablet"],["“How's fish going? MANY”"],["FishZen drift — “now my lilies are ruined”"]]},
+    artist:{photos:[["Tablet fish art on the desk — “never finished”"],["Calligraphy, black characters"],["Calligraphy painting, red"],["Origami fish in Taiwan"],["Fish artwork on a 14.6-inch screen · 2024"],["London Bridge sketch"],["Louisa Coffee opening-video drawing"],["Creature sketches"],["Steven's cube doodle"]]},
+    youtuber:{photos:[["Breakfast in the Room — thumbnail"],["Ultimate tablet art — thumbnail"],["Samsung Galaxy Tab S6 review"],["Pineapple tart review, four cities"]]},
+    thesis:{photos:[["The qualitative-research textbook · Nov 2026"],["Spreadsheet, not hate — research/admin mood, not thesis proof",1],["Studying on the train, 2020 — study-desk proxy",1],["Notes and sketchbook, 2018 — study-desk proxy",1]],
+      note:"The textbook is real; the rest are labelled study-desk proxies until a thesis-desk photo surfaces."}
+  };
+  var gal=document.getElementById('lifeGallery'), grid=document.getElementById('lgGrid'),
+      title=document.getElementById('lgTitle'), count=document.getElementById('lgCount'),
+      note=document.getElementById('lgNote'), scrollBox=document.getElementById('lgScroll'),
+      lastFocus=null;
+  if(!gal) return;
+  function pad(n){ return (n<10?'0':'')+n; }
+  function open(card){
+    var life=card.dataset.life, data=LIVES[life]; if(!data) return;
+    lastFocus=document.activeElement;
+    title.innerHTML=card.querySelector('h3').innerHTML;
+    var photos=data.photos;
+    count.textContent=photos.length ? photos.length+(photos.length===1?' real photo':' real photos') : 'no real photo yet';
+    var hasProxy=photos.some(function(ph){return ph[1];});
+    note.textContent=(data.note||'')+(hasProxy&&!data.note?'Proxy = a real Steven photo from that world, not proof of that exact job.':'');
+    note.style.display=note.textContent?'':'none';
+    grid.innerHTML='';
+    if(!photos.length){
+      grid.innerHTML='<div class="lg-empty"><div class="big">Still swimming for this one.</div>'+
+        '<p>No safe real photo of Hope Cram School has been found in the archives yet — so none is faked here. '+
+        'Steven, point to one and it will splurt out with the rest.</p></div>';
+      grid.style.display='block';
+    } else {
+      grid.style.display='';
+      photos.forEach(function(ph,i){
+        var fig=document.createElement('figure');
+        fig.style.setProperty('--d',(i*65)+'ms');
+        fig.style.setProperty('--r',(((i*47)%13)-6)+'deg');
+        var img=document.createElement('img');
+        img.src='assets/lives/'+life+'/'+pad(i+1)+'.jpg';
+        img.alt=ph[0]; img.loading='lazy';
+        var cap=document.createElement('figcaption');
+        if(ph[1]){ var b=document.createElement('span'); b.className='proxy-badge'; b.textContent='Proxy'; cap.appendChild(b); }
+        cap.appendChild(document.createTextNode(ph[0]));
+        fig.appendChild(img); fig.appendChild(cap); grid.appendChild(fig);
+      });
+    }
+    scrollBox.scrollTop=0;
+    gal.classList.add('open');
+    document.body.style.overflow='hidden';
+    document.getElementById('lgClose').focus();
+  }
+  function close(){
+    gal.classList.remove('open');
+    document.body.style.overflow='';
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('#occGrid .occ').forEach(function(card){
+    var data=LIVES[card.dataset.life]; if(!data) return;
+    var btn=document.createElement('button');
+    btn.type='button';
+    btn.className='splurt-btn'+(data.photos.length?'':' none');
+    btn.textContent=data.photos.length ?
+      '✦ Burst open · '+data.photos.length+' real photo'+(data.photos.length===1?'':'s') :
+      'Real photos still to find';
+    btn.setAttribute('aria-haspopup','dialog');
+    card.querySelector('.body').appendChild(btn);
+    btn.addEventListener('click',function(e){ e.stopPropagation(); open(card); });
+    var img=card.querySelector('img');
+    if(img){ img.title='Tap for real photos';
+      img.addEventListener('click',function(e){ e.stopPropagation(); open(card); }); }
+  });
+  document.getElementById('lgClose').addEventListener('click',close);
+  gal.addEventListener('click',function(e){ if(e.target===gal) close(); });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&gal.classList.contains('open')) close();
+  });
+})();
+
+// floating section jumper — tiny centred prev · dot · next pill, expands on tap
+(function(){
+  var IDS=['story','metrics','lives','art','food','games','music','writing','credentials','social'];
+  var NAMES={story:'Story',metrics:'Metrics',lives:'Many Lives',art:'Art',food:'Food',games:'Games',music:'Music',writing:'Writing',credentials:'Credentials',social:'Social'};
+  var secs=IDS.map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var nav=document.getElementById('secNav'), prev=document.getElementById('secPrev'),
+      next=document.getElementById('secNext'), toggle=document.getElementById('secToggle'),
+      panel=document.getElementById('secPanel'),
+      nameEl=document.getElementById('secName'),
+      dotsEl=document.getElementById('secDots'), fill=document.getElementById('secFill');
+  if(!nav||!secs.length) return;
+  var cur=0;
+  function setOpen(open){
+    nav.classList.toggle('open',open);
+    if(toggle){ toggle.setAttribute('aria-expanded',open?'true':'false');
+      toggle.setAttribute('aria-label',(open?'Hide':'Show')+' section menu — currently '+NAMES[secs[cur].id]+', '+(cur+1)+' of '+secs.length); }
+    if(panel){ panel.inert=!open; panel.setAttribute('aria-hidden',open?'false':'true'); }
+  }
+  if(toggle) toggle.addEventListener('click',function(){ setOpen(!nav.classList.contains('open')); });
+  document.addEventListener('click',function(e){ if(!nav.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setOpen(false); });
+  var dots=secs.map(function(sec,i){
+    var b=document.createElement('button');
+    b.type='button'; b.setAttribute('aria-label','Go to '+NAMES[sec.id]);
+    b.innerHTML='<i></i>';
+    b.addEventListener('click',function(){ go(i); setOpen(false); });
+    dotsEl.appendChild(b);
+    return b;
+  });
+  function go(i){
+    i=Math.max(0,Math.min(secs.length-1,i));
+    secs[i].scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
+  }
+  prev.addEventListener('click',function(){ go(cur-1); });
+  next.addEventListener('click',function(){ go(cur+1); });
+  function update(){
+    var probe=window.scrollY+window.innerHeight*0.38, idx=0;
+    secs.forEach(function(sec,i){
+      if(sec.getBoundingClientRect().top+window.scrollY<=probe) idx=i;
+    });
+    cur=idx;
+    nameEl.innerHTML=NAMES[secs[cur].id]+' <span>'+(cur+1)+'/'+secs.length+'</span>';
+    dots.forEach(function(d,i){ d.classList.toggle('on',i===cur); });
+    prev.disabled=cur===0;
+    next.disabled=cur===secs.length-1;
+    prev.setAttribute('aria-label',cur>0?'Previous section: '+NAMES[secs[cur-1].id]:'Previous section');
+    next.setAttribute('aria-label',cur<secs.length-1?'Next section: '+NAMES[secs[cur+1].id]:'Next section');
+    if(toggle) toggle.setAttribute('aria-label',(nav.classList.contains('open')?'Hide':'Show')+' section menu — currently '+NAMES[secs[cur].id]+', '+(cur+1)+' of '+secs.length);
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    fill.style.width=(max>0?Math.min(100,window.scrollY/max*100):0)+'%';
+  }
+  var ticking=false, dimTimer=null;
+  window.addEventListener('scroll',function(){
+    if(!nav.classList.contains('open')){
+      nav.classList.add('dim');
+      clearTimeout(dimTimer);
+      dimTimer=setTimeout(function(){ nav.classList.remove('dim'); },900);
+    }
+    if(!ticking){ ticking=true; requestAnimationFrame(function(){ ticking=false; update(); }); }
+  },{passive:true});
+  window.addEventListener('resize',update,{passive:true});
+  update();
+  // edge swipe: start at a screen edge, swipe inward to jump a section
+  var sx=null,sy=null,edge=0;
+  document.addEventListener('touchstart',function(e){
+    if(e.touches.length!==1){ sx=null; return; }
+    var t=e.touches[0], w=window.innerWidth;
+    if(t.clientX<26){ edge=1; sx=t.clientX; sy=t.clientY; }
+    else if(t.clientX>w-26){ edge=-1; sx=t.clientX; sy=t.clientY; }
+    else sx=null;
+  },{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(sx===null) return;
+    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
+    sx=null;
+    if(document.querySelector('.lightbox.open,.life-gallery.open')) return;
+    if(Math.abs(dx)>72&&Math.abs(dy)<56){
+      if(edge===1&&dx>0) go(cur+1);        // left edge, swipe right: next
+      else if(edge===-1&&dx<0) go(cur-1);  // right edge, swipe left: previous
+    }
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

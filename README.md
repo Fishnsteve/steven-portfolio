@@ -1,2 +1,2 @@
-# steven-portfolio
-Redirect bio.stevens.games to Steven's Ultimate Portfolio
+# Steven Portfolio
+Static site for bio.stevens.games. index.html + assets/*.webp (lazy-loaded).
